@@ -1,0 +1,274 @@
+[
+  {
+    "id": "xian-qinshihuang",
+    "cityId": "xian",
+    "name": "秦始皇帝陵博物院",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/xian/xian-qinshihuang-main.jpg",
+      "alt": "秦始皇帝陵博物院 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xian-chengqiang",
+    "cityId": "xian",
+    "name": "西安城墙",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/xian/xian-chengqiang-main.jpg",
+      "alt": "西安城墙 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xian-dayanta",
+    "cityId": "xian",
+    "name": "大雁塔",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/xian/xian-dayanta-main.jpg",
+      "alt": "大雁塔 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xian-datangbuyecheng",
+    "cityId": "xian",
+    "name": "大唐不夜城",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/xian/xian-datangbuyecheng-main.jpg",
+      "alt": "大唐不夜城 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xian-shaanxi-history-museum",
+    "cityId": "xian",
+    "name": "陕西历史博物馆",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/xian/xian-shaanxi-history-museum-main.jpg",
+      "alt": "陕西历史博物馆 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xian-hanyangling",
+    "cityId": "xian",
+    "name": "汉阳陵",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/xian/xian-hanyangling-main.jpg",
+      "alt": "汉阳陵 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xian-guangrensi",
+    "cityId": "xian",
+    "name": "广仁寺",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/xian/xian-guangrensi-main.jpg",
+      "alt": "广仁寺 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xian-xiaoyanta",
+    "cityId": "xian",
+    "name": "小雁塔及西安博物院",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/xian/xian-xiaoyanta-main.jpg",
+      "alt": "小雁塔及西安博物院 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  }
+]

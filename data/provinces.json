@@ -1,0 +1,240 @@
+[
+  {
+    "id": "beijing",
+    "name": "北京",
+    "type": "municipality",
+    "geoFeatureId": "110000",
+    "representativeCityId": "beijing"
+  },
+  {
+    "id": "tianjin",
+    "name": "天津",
+    "type": "municipality",
+    "geoFeatureId": "120000",
+    "representativeCityId": "tianjin"
+  },
+  {
+    "id": "hebei",
+    "name": "河北",
+    "type": "province",
+    "geoFeatureId": "130000",
+    "representativeCityId": "shijiazhuang"
+  },
+  {
+    "id": "shanxi",
+    "name": "山西",
+    "type": "province",
+    "geoFeatureId": "140000",
+    "representativeCityId": "datong"
+  },
+  {
+    "id": "neimenggu",
+    "name": "内蒙古",
+    "type": "autonomous-region",
+    "geoFeatureId": "150000",
+    "representativeCityId": "hohhot"
+  },
+  {
+    "id": "liaoning",
+    "name": "辽宁",
+    "type": "province",
+    "geoFeatureId": "210000",
+    "representativeCityId": "dalian"
+  },
+  {
+    "id": "jilin",
+    "name": "吉林",
+    "type": "province",
+    "geoFeatureId": "220000",
+    "representativeCityId": "changchun"
+  },
+  {
+    "id": "heilongjiang",
+    "name": "黑龙江",
+    "type": "province",
+    "geoFeatureId": "230000",
+    "representativeCityId": "harbin"
+  },
+  {
+    "id": "shanghai",
+    "name": "上海",
+    "type": "municipality",
+    "geoFeatureId": "310000",
+    "representativeCityId": "shanghai"
+  },
+  {
+    "id": "jiangsu",
+    "name": "江苏",
+    "type": "province",
+    "geoFeatureId": "320000",
+    "representativeCityId": "suzhou"
+  },
+  {
+    "id": "zhejiang",
+    "name": "浙江",
+    "type": "province",
+    "geoFeatureId": "330000",
+    "representativeCityId": "hangzhou"
+  },
+  {
+    "id": "anhui",
+    "name": "安徽",
+    "type": "province",
+    "geoFeatureId": "340000",
+    "representativeCityId": "hefei"
+  },
+  {
+    "id": "fujian",
+    "name": "福建",
+    "type": "province",
+    "geoFeatureId": "350000",
+    "representativeCityId": "xiamen"
+  },
+  {
+    "id": "jiangxi",
+    "name": "江西",
+    "type": "province",
+    "geoFeatureId": "360000",
+    "representativeCityId": "jingdezhen"
+  },
+  {
+    "id": "shandong",
+    "name": "山东",
+    "type": "province",
+    "geoFeatureId": "370000",
+    "representativeCityId": "qingdao"
+  },
+  {
+    "id": "henan",
+    "name": "河南",
+    "type": "province",
+    "geoFeatureId": "410000",
+    "representativeCityId": "luoyang"
+  },
+  {
+    "id": "hubei",
+    "name": "湖北",
+    "type": "province",
+    "geoFeatureId": "420000",
+    "representativeCityId": "wuhan"
+  },
+  {
+    "id": "hunan",
+    "name": "湖南",
+    "type": "province",
+    "geoFeatureId": "430000",
+    "representativeCityId": "zhangjiajie"
+  },
+  {
+    "id": "guangdong",
+    "name": "广东",
+    "type": "province",
+    "geoFeatureId": "440000",
+    "representativeCityId": "guangzhou"
+  },
+  {
+    "id": "guangxi",
+    "name": "广西",
+    "type": "autonomous-region",
+    "geoFeatureId": "450000",
+    "representativeCityId": "guilin"
+  },
+  {
+    "id": "hainan",
+    "name": "海南",
+    "type": "province",
+    "geoFeatureId": "460000",
+    "representativeCityId": "haikou"
+  },
+  {
+    "id": "chongqing",
+    "name": "重庆",
+    "type": "municipality",
+    "geoFeatureId": "500000",
+    "representativeCityId": "chongqing"
+  },
+  {
+    "id": "sichuan",
+    "name": "四川",
+    "type": "province",
+    "geoFeatureId": "510000",
+    "representativeCityId": "chengdu"
+  },
+  {
+    "id": "guizhou",
+    "name": "贵州",
+    "type": "province",
+    "geoFeatureId": "520000",
+    "representativeCityId": "guiyang"
+  },
+  {
+    "id": "yunnan",
+    "name": "云南",
+    "type": "province",
+    "geoFeatureId": "530000",
+    "representativeCityId": "dali"
+  },
+  {
+    "id": "xizang",
+    "name": "西藏",
+    "type": "autonomous-region",
+    "geoFeatureId": "540000",
+    "representativeCityId": "lhasa"
+  },
+  {
+    "id": "shaanxi",
+    "name": "陕西",
+    "type": "province",
+    "geoFeatureId": "610000",
+    "representativeCityId": "xian"
+  },
+  {
+    "id": "gansu",
+    "name": "甘肃",
+    "type": "province",
+    "geoFeatureId": "620000",
+    "representativeCityId": "lanzhou"
+  },
+  {
+    "id": "qinghai",
+    "name": "青海",
+    "type": "province",
+    "geoFeatureId": "630000",
+    "representativeCityId": "xining"
+  },
+  {
+    "id": "ningxia",
+    "name": "宁夏",
+    "type": "autonomous-region",
+    "geoFeatureId": "640000",
+    "representativeCityId": "yinchuan"
+  },
+  {
+    "id": "xinjiang",
+    "name": "新疆",
+    "type": "autonomous-region",
+    "geoFeatureId": "650000",
+    "representativeCityId": "urumqi"
+  },
+  {
+    "id": "taiwan",
+    "name": "台湾",
+    "type": "province",
+    "geoFeatureId": "710000",
+    "representativeCityId": "taipei"
+  },
+  {
+    "id": "hong-kong",
+    "name": "香港",
+    "type": "special-administrative-region",
+    "geoFeatureId": "810000",
+    "representativeCityId": "hong-kong"
+  },
+  {
+    "id": "macao",
+    "name": "澳门",
+    "type": "special-administrative-region",
+    "geoFeatureId": "820000",
+    "representativeCityId": "macao"
+  }
+]

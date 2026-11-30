@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+@theme {
+  /* 基础深色底板 */
+  --color-background: #0a0f1e;
+  --color-surface: #101728;
+  --color-surface-2: #1a2237;
+  --color-border: #2a3550;
+  --color-foreground: #e8edf7;
+  --color-muted: #9aa7c0;
+
+  /* 五城主题色（成都/重庆/北京/西安/杭州） */
+  --color-chengdu: #4a6b4f;
+  --color-chongqing: #e8753a;
+  --color-beijing: #a32929;
+  --color-xian: #b55a2e;
+  --color-hangzhou: #4f7d7b;
+
+  /* 字体 */
+  --font-sans: "Inter", "PingFang SC", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  min-height: 100vh;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}

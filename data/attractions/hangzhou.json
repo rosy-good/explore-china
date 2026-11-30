@@ -1,0 +1,274 @@
+[
+  {
+    "id": "hangzhou-xihu",
+    "cityId": "hangzhou",
+    "name": "西湖",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/hangzhou/hangzhou-xihu-main.jpg",
+      "alt": "西湖 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hangzhou-lingyinsi",
+    "cityId": "hangzhou",
+    "name": "灵隐寺",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/hangzhou/hangzhou-lingyinsi-main.jpg",
+      "alt": "灵隐寺 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hangzhou-xixi",
+    "cityId": "hangzhou",
+    "name": "西溪国家湿地公园",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/hangzhou/hangzhou-xixi-main.jpg",
+      "alt": "西溪国家湿地公园 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hangzhou-leifengta",
+    "cityId": "hangzhou",
+    "name": "雷峰塔",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/hangzhou/hangzhou-leifengta-main.jpg",
+      "alt": "雷峰塔 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hangzhou-longjingcun",
+    "cityId": "hangzhou",
+    "name": "龙井村",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/hangzhou/hangzhou-longjingcun-main.jpg",
+      "alt": "龙井村 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hangzhou-yunqi",
+    "cityId": "hangzhou",
+    "name": "云栖竹径",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/hangzhou/hangzhou-yunqi-main.jpg",
+      "alt": "云栖竹径 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hangzhou-faxisi",
+    "cityId": "hangzhou",
+    "name": "法喜寺",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/hangzhou/hangzhou-faxisi-main.jpg",
+      "alt": "法喜寺 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hangzhou-guozhuang",
+    "cityId": "hangzhou",
+    "name": "郭庄",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/hangzhou/hangzhou-guozhuang-main.jpg",
+      "alt": "郭庄 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  }
+]

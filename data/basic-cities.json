@@ -1,0 +1,2960 @@
+[
+  {
+    "id": "hefei-baogongyuan",
+    "cityId": "hefei",
+    "name": "包公园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hefei.jpg",
+      "alt": "合肥 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hefei-sanhe",
+    "cityId": "hefei",
+    "name": "三河古镇",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hefei.jpg",
+      "alt": "合肥 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hefei-chaohu",
+    "cityId": "hefei",
+    "name": "巢湖风景区",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hefei.jpg",
+      "alt": "合肥 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xiamen-gulangyu",
+    "cityId": "xiamen",
+    "name": "鼓浪屿",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/xiamen.jpg",
+      "alt": "厦门 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xiamen-zhiwuyuan",
+    "cityId": "xiamen",
+    "name": "厦门园林植物园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/xiamen.jpg",
+      "alt": "厦门 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xiamen-huandaolu",
+    "cityId": "xiamen",
+    "name": "环岛路",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/xiamen.jpg",
+      "alt": "厦门 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "lanzhou-gansu-bowuguan",
+    "cityId": "lanzhou",
+    "name": "甘肃省博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/lanzhou.jpg",
+      "alt": "兰州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "lanzhou-huanghe",
+    "cityId": "lanzhou",
+    "name": "黄河风情线",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/lanzhou.jpg",
+      "alt": "兰州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "lanzhou-baitashan",
+    "cityId": "lanzhou",
+    "name": "白塔山公园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/lanzhou.jpg",
+      "alt": "兰州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guangzhou-guangzhouta",
+    "cityId": "guangzhou",
+    "name": "广州塔",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guangzhou.jpg",
+      "alt": "广州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guangzhou-chenjiaci",
+    "cityId": "guangzhou",
+    "name": "陈家祠",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guangzhou.jpg",
+      "alt": "广州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guangzhou-shamian",
+    "cityId": "guangzhou",
+    "name": "沙面",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guangzhou.jpg",
+      "alt": "广州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guiyang-qingyan",
+    "cityId": "guiyang",
+    "name": "青岩古镇",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guiyang.jpg",
+      "alt": "贵阳 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guiyang-qianlingshan",
+    "cityId": "guiyang",
+    "name": "黔灵山公园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guiyang.jpg",
+      "alt": "贵阳 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guiyang-jiaxiulou",
+    "cityId": "guiyang",
+    "name": "甲秀楼",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guiyang.jpg",
+      "alt": "贵阳 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "haikou-qilou",
+    "cityId": "haikou",
+    "name": "骑楼老街",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/haikou.jpg",
+      "alt": "海口 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "haikou-jiarihaitan",
+    "cityId": "haikou",
+    "name": "假日海滩",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/haikou.jpg",
+      "alt": "海口 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "haikou-huoshankou",
+    "cityId": "haikou",
+    "name": "火山口国家地质公园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/haikou.jpg",
+      "alt": "海口 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "shijiazhuang-zhengding",
+    "cityId": "shijiazhuang",
+    "name": "正定古城",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/shijiazhuang.jpg",
+      "alt": "石家庄 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "shijiazhuang-xibaipo",
+    "cityId": "shijiazhuang",
+    "name": "西柏坡",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/shijiazhuang.jpg",
+      "alt": "石家庄 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "shijiazhuang-zhangshiyan",
+    "cityId": "shijiazhuang",
+    "name": "嶂石岩",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/shijiazhuang.jpg",
+      "alt": "石家庄 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "harbin-zhongyangdajie",
+    "cityId": "harbin",
+    "name": "中央大街",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/harbin.jpg",
+      "alt": "哈尔滨 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "harbin-shengsuofeiya",
+    "cityId": "harbin",
+    "name": "圣索菲亚教堂",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/harbin.jpg",
+      "alt": "哈尔滨 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "harbin-taiyangdao",
+    "cityId": "harbin",
+    "name": "太阳岛",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/harbin.jpg",
+      "alt": "哈尔滨 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "luoyang-longmen",
+    "cityId": "luoyang",
+    "name": "龙门石窟",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/luoyang.jpg",
+      "alt": "洛阳 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "luoyang-bowuguan",
+    "cityId": "luoyang",
+    "name": "洛阳博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/luoyang.jpg",
+      "alt": "洛阳 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "luoyang-luoyi",
+    "cityId": "luoyang",
+    "name": "洛邑古城",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/luoyang.jpg",
+      "alt": "洛阳 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "wuhan-huanghelou",
+    "cityId": "wuhan",
+    "name": "黄鹤楼",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/wuhan.jpg",
+      "alt": "武汉 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "wuhan-donghu",
+    "cityId": "wuhan",
+    "name": "东湖",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/wuhan.jpg",
+      "alt": "武汉 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "wuhan-hubei-bowuguan",
+    "cityId": "wuhan",
+    "name": "湖北省博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/wuhan.jpg",
+      "alt": "武汉 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "zhangjiajie-senlingongyuan",
+    "cityId": "zhangjiajie",
+    "name": "张家界国家森林公园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/zhangjiajie.jpg",
+      "alt": "张家界 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "zhangjiajie-tianmenshan",
+    "cityId": "zhangjiajie",
+    "name": "天门山",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/zhangjiajie.jpg",
+      "alt": "张家界 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "zhangjiajie-huanglongdong",
+    "cityId": "zhangjiajie",
+    "name": "黄龙洞",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/zhangjiajie.jpg",
+      "alt": "张家界 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "suzhou-zhuozhengyuan",
+    "cityId": "suzhou",
+    "name": "拙政园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/suzhou.jpg",
+      "alt": "苏州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "suzhou-huqiu",
+    "cityId": "suzhou",
+    "name": "虎丘",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/suzhou.jpg",
+      "alt": "苏州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "suzhou-pingjianglu",
+    "cityId": "suzhou",
+    "name": "平江路",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/suzhou.jpg",
+      "alt": "苏州 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "jingdezhen-taoci-bowuguan",
+    "cityId": "jingdezhen",
+    "name": "景德镇中国陶瓷博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/jingdezhen.jpg",
+      "alt": "景德镇 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "jingdezhen-yaoli",
+    "cityId": "jingdezhen",
+    "name": "瑶里古镇",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/jingdezhen.jpg",
+      "alt": "景德镇 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "jingdezhen-taoxichuan",
+    "cityId": "jingdezhen",
+    "name": "陶溪川",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/jingdezhen.jpg",
+      "alt": "景德镇 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "changchun-weimanhuanggong",
+    "cityId": "changchun",
+    "name": "伪满皇宫博物院",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/changchun.jpg",
+      "alt": "长春 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "changchun-jingyuetan",
+    "cityId": "changchun",
+    "name": "净月潭",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/changchun.jpg",
+      "alt": "长春 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "changchun-changying",
+    "cityId": "changchun",
+    "name": "长影旧址博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/changchun.jpg",
+      "alt": "长春 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "dalian-xinghai",
+    "cityId": "dalian",
+    "name": "星海广场",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/dalian.jpg",
+      "alt": "大连 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "dalian-jinshitan",
+    "cityId": "dalian",
+    "name": "金石滩",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/dalian.jpg",
+      "alt": "大连 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "dalian-laohutan",
+    "cityId": "dalian",
+    "name": "老虎滩海洋公园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/dalian.jpg",
+      "alt": "大连 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xining-qinghai-bowuguan",
+    "cityId": "xining",
+    "name": "青海省博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/xining.jpg",
+      "alt": "西宁 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xining-taersi",
+    "cityId": "xining",
+    "name": "塔尔寺",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/xining.jpg",
+      "alt": "西宁 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "xining-dongguan",
+    "cityId": "xining",
+    "name": "东关清真大寺",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/xining.jpg",
+      "alt": "西宁 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "qingdao-zhanqiao",
+    "cityId": "qingdao",
+    "name": "栈桥",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/qingdao.jpg",
+      "alt": "青岛 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "qingdao-badaguan",
+    "cityId": "qingdao",
+    "name": "八大关",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/qingdao.jpg",
+      "alt": "青岛 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "qingdao-laoshan",
+    "cityId": "qingdao",
+    "name": "崂山",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/qingdao.jpg",
+      "alt": "青岛 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "datong-yungang",
+    "cityId": "datong",
+    "name": "云冈石窟",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/datong.jpg",
+      "alt": "大同 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "datong-huayansi",
+    "cityId": "datong",
+    "name": "华严寺",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/datong.jpg",
+      "alt": "大同 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "datong-guchengqiang",
+    "cityId": "datong",
+    "name": "古城墙",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/datong.jpg",
+      "alt": "大同 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "dali-gucheng",
+    "cityId": "dali",
+    "name": "大理古城",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/dali.jpg",
+      "alt": "大理 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "dali-erhai",
+    "cityId": "dali",
+    "name": "洱海",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/dali.jpg",
+      "alt": "大理 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "dali-chongshengsi",
+    "cityId": "dali",
+    "name": "崇圣寺三塔",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/dali.jpg",
+      "alt": "大理 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "taipei-101",
+    "cityId": "taipei",
+    "name": "台北101",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/taipei.jpg",
+      "alt": "台北 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "taipei-gugong",
+    "cityId": "taipei",
+    "name": "国立故宫博物院",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/taipei.jpg",
+      "alt": "台北 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "taipei-xiangshan",
+    "cityId": "taipei",
+    "name": "象山步道",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/taipei.jpg",
+      "alt": "台北 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hohhot-dazhaosi",
+    "cityId": "hohhot",
+    "name": "大召寺",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hohhot.jpg",
+      "alt": "呼和浩特 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hohhot-neimenggu-bowuyuan",
+    "cityId": "hohhot",
+    "name": "内蒙古博物院",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hohhot.jpg",
+      "alt": "呼和浩特 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hohhot-zhaojun",
+    "cityId": "hohhot",
+    "name": "昭君博物院",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hohhot.jpg",
+      "alt": "呼和浩特 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guilin-lijiang",
+    "cityId": "guilin",
+    "name": "漓江",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guilin.jpg",
+      "alt": "桂林 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guilin-xiangbishan",
+    "cityId": "guilin",
+    "name": "象鼻山",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guilin.jpg",
+      "alt": "桂林 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "guilin-liangjiangsihu",
+    "cityId": "guilin",
+    "name": "两江四湖",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/guilin.jpg",
+      "alt": "桂林 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "yinchuan-xixialing",
+    "cityId": "yinchuan",
+    "name": "西夏陵",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/yinchuan.jpg",
+      "alt": "银川 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "yinchuan-zhenbeibu",
+    "cityId": "yinchuan",
+    "name": "镇北堡西部影城",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/yinchuan.jpg",
+      "alt": "银川 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "yinchuan-helanshan",
+    "cityId": "yinchuan",
+    "name": "贺兰山岩画",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/yinchuan.jpg",
+      "alt": "银川 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "lhasa-budalagong",
+    "cityId": "lhasa",
+    "name": "布达拉宫",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/lhasa.jpg",
+      "alt": "拉萨 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "lhasa-dazhaosi",
+    "cityId": "lhasa",
+    "name": "大昭寺",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/lhasa.jpg",
+      "alt": "拉萨 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "lhasa-luobulinka",
+    "cityId": "lhasa",
+    "name": "罗布林卡",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/lhasa.jpg",
+      "alt": "拉萨 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "urumqi-xinjiang-bowuguan",
+    "cityId": "urumqi",
+    "name": "新疆维吾尔自治区博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/urumqi.jpg",
+      "alt": "乌鲁木齐 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "urumqi-tianshan",
+    "cityId": "urumqi",
+    "name": "天山大峡谷",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/urumqi.jpg",
+      "alt": "乌鲁木齐 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "urumqi-dabazha",
+    "cityId": "urumqi",
+    "name": "国际大巴扎",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/urumqi.jpg",
+      "alt": "乌鲁木齐 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "shanghai-waitan",
+    "cityId": "shanghai",
+    "name": "外滩",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/shanghai.jpg",
+      "alt": "上海 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "shanghai-yuyuan",
+    "cityId": "shanghai",
+    "name": "豫园",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/shanghai.jpg",
+      "alt": "上海 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "shanghai-bowuguan",
+    "cityId": "shanghai",
+    "name": "上海博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/shanghai.jpg",
+      "alt": "上海 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "tianjin-wudadao",
+    "cityId": "tianjin",
+    "name": "五大道",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/tianjin.jpg",
+      "alt": "天津 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "tianjin-zhiyan",
+    "cityId": "tianjin",
+    "name": "天津之眼",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/tianjin.jpg",
+      "alt": "天津 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "tianjin-guwenhuajie",
+    "cityId": "tianjin",
+    "name": "古文化街",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/tianjin.jpg",
+      "alt": "天津 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hong-kong-victoria-harbour",
+    "cityId": "hong-kong",
+    "name": "维多利亚港",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hong-kong.jpg",
+      "alt": "香港 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hong-kong-the-peak",
+    "cityId": "hong-kong",
+    "name": "太平山顶",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hong-kong.jpg",
+      "alt": "香港 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "hong-kong-palace-museum",
+    "cityId": "hong-kong",
+    "name": "香港故宫文化博物馆",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/hong-kong.jpg",
+      "alt": "香港 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "macao-dasanba",
+    "cityId": "macao",
+    "name": "大三巴牌坊",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/macao.jpg",
+      "alt": "澳门 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "macao-senado-square",
+    "cityId": "macao",
+    "name": "议事亭前地",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/macao.jpg",
+      "alt": "澳门 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "macao-tourism-tower",
+    "cityId": "macao",
+    "name": "澳门旅游塔",
+    "category": "classic",
+    "isFeatured": false,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/cities/macao.jpg",
+      "alt": "澳门 城市代表图",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  }
+]

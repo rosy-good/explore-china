@@ -1,0 +1,8 @@
+node_modules
+dist
+dist-ssr
+*.local
+.DS_Store
+.screenshots
+*.tsbuildinfo
+.trae-html-share-packages

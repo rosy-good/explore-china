@@ -1,0 +1,274 @@
+[
+  {
+    "id": "chongqing-hongyadong",
+    "cityId": "chongqing",
+    "name": "洪崖洞",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/chongqing/chongqing-hongyadong-main.jpg",
+      "alt": "洪崖洞 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "chongqing-jiefangbei",
+    "cityId": "chongqing",
+    "name": "解放碑",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/chongqing/chongqing-jiefangbei-main.jpg",
+      "alt": "解放碑 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "chongqing-ciqikou",
+    "cityId": "chongqing",
+    "name": "磁器口古镇",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/chongqing/chongqing-ciqikou-main.jpg",
+      "alt": "磁器口古镇 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "chongqing-changjiang-suodao",
+    "cityId": "chongqing",
+    "name": "长江索道",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/chongqing/chongqing-changjiang-suodao-main.jpg",
+      "alt": "长江索道 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "chongqing-wulong",
+    "cityId": "chongqing",
+    "name": "武隆喀斯特",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/chongqing/chongqing-wulong-main.jpg",
+      "alt": "武隆喀斯特 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "chongqing-eling-park",
+    "cityId": "chongqing",
+    "name": "鹅岭公园",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/chongqing/chongqing-eling-park-main.jpg",
+      "alt": "鹅岭公园 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "chongqing-shanchengxiang",
+    "cityId": "chongqing",
+    "name": "山城巷",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/chongqing/chongqing-shanchengxiang-main.jpg",
+      "alt": "山城巷 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "chongqing-huangjueping",
+    "cityId": "chongqing",
+    "name": "黄桷坪涂鸦街",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/chongqing/chongqing-huangjueping-main.jpg",
+      "alt": "黄桷坪涂鸦街 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  }
+]

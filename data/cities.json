@@ -1,0 +1,308 @@
+[
+  {
+    "id": "beijing",
+    "name": "北京",
+    "provinceId": "beijing",
+    "isFeatured": true,
+    "theme": "beijing",
+    "intro": "待补充",
+    "coverImage": "/images/cities/beijing.jpg"
+  },
+  {
+    "id": "tianjin",
+    "name": "天津",
+    "provinceId": "tianjin",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/tianjin.jpg"
+  },
+  {
+    "id": "shijiazhuang",
+    "name": "石家庄",
+    "provinceId": "hebei",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/shijiazhuang.jpg"
+  },
+  {
+    "id": "datong",
+    "name": "大同",
+    "provinceId": "shanxi",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/datong.jpg"
+  },
+  {
+    "id": "hohhot",
+    "name": "呼和浩特",
+    "provinceId": "neimenggu",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/hohhot.jpg"
+  },
+  {
+    "id": "dalian",
+    "name": "大连",
+    "provinceId": "liaoning",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/dalian.jpg"
+  },
+  {
+    "id": "changchun",
+    "name": "长春",
+    "provinceId": "jilin",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/changchun.jpg"
+  },
+  {
+    "id": "harbin",
+    "name": "哈尔滨",
+    "provinceId": "heilongjiang",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/harbin.jpg"
+  },
+  {
+    "id": "shanghai",
+    "name": "上海",
+    "provinceId": "shanghai",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/shanghai.jpg"
+  },
+  {
+    "id": "suzhou",
+    "name": "苏州",
+    "provinceId": "jiangsu",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/suzhou.jpg"
+  },
+  {
+    "id": "hangzhou",
+    "name": "杭州",
+    "provinceId": "zhejiang",
+    "isFeatured": true,
+    "theme": "hangzhou",
+    "intro": "待补充",
+    "coverImage": "/images/cities/hangzhou.jpg"
+  },
+  {
+    "id": "hefei",
+    "name": "合肥",
+    "provinceId": "anhui",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/hefei.jpg"
+  },
+  {
+    "id": "xiamen",
+    "name": "厦门",
+    "provinceId": "fujian",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/xiamen.jpg"
+  },
+  {
+    "id": "jingdezhen",
+    "name": "景德镇",
+    "provinceId": "jiangxi",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/jingdezhen.jpg"
+  },
+  {
+    "id": "qingdao",
+    "name": "青岛",
+    "provinceId": "shandong",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/qingdao.jpg"
+  },
+  {
+    "id": "luoyang",
+    "name": "洛阳",
+    "provinceId": "henan",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/luoyang.jpg"
+  },
+  {
+    "id": "wuhan",
+    "name": "武汉",
+    "provinceId": "hubei",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/wuhan.jpg"
+  },
+  {
+    "id": "zhangjiajie",
+    "name": "张家界",
+    "provinceId": "hunan",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/zhangjiajie.jpg"
+  },
+  {
+    "id": "guangzhou",
+    "name": "广州",
+    "provinceId": "guangdong",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/guangzhou.jpg"
+  },
+  {
+    "id": "guilin",
+    "name": "桂林",
+    "provinceId": "guangxi",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/guilin.jpg"
+  },
+  {
+    "id": "haikou",
+    "name": "海口",
+    "provinceId": "hainan",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/haikou.jpg"
+  },
+  {
+    "id": "chongqing",
+    "name": "重庆",
+    "provinceId": "chongqing",
+    "isFeatured": true,
+    "theme": "chongqing",
+    "intro": "待补充",
+    "coverImage": "/images/cities/chongqing.jpg"
+  },
+  {
+    "id": "chengdu",
+    "name": "成都",
+    "provinceId": "sichuan",
+    "isFeatured": true,
+    "theme": "chengdu",
+    "intro": "待补充",
+    "coverImage": "/images/cities/chengdu.jpg"
+  },
+  {
+    "id": "guiyang",
+    "name": "贵阳",
+    "provinceId": "guizhou",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/guiyang.jpg"
+  },
+  {
+    "id": "dali",
+    "name": "大理",
+    "provinceId": "yunnan",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/dali.jpg"
+  },
+  {
+    "id": "lhasa",
+    "name": "拉萨",
+    "provinceId": "xizang",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/lhasa.jpg"
+  },
+  {
+    "id": "xian",
+    "name": "西安",
+    "provinceId": "shaanxi",
+    "isFeatured": true,
+    "theme": "xian",
+    "intro": "待补充",
+    "coverImage": "/images/cities/xian.jpg"
+  },
+  {
+    "id": "lanzhou",
+    "name": "兰州",
+    "provinceId": "gansu",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/lanzhou.jpg"
+  },
+  {
+    "id": "xining",
+    "name": "西宁",
+    "provinceId": "qinghai",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/xining.jpg"
+  },
+  {
+    "id": "yinchuan",
+    "name": "银川",
+    "provinceId": "ningxia",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/yinchuan.jpg"
+  },
+  {
+    "id": "urumqi",
+    "name": "乌鲁木齐",
+    "provinceId": "xinjiang",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/urumqi.jpg"
+  },
+  {
+    "id": "taipei",
+    "name": "台北",
+    "provinceId": "taiwan",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/taipei.jpg"
+  },
+  {
+    "id": "hong-kong",
+    "name": "香港",
+    "provinceId": "hong-kong",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/hong-kong.jpg"
+  },
+  {
+    "id": "macao",
+    "name": "澳门",
+    "provinceId": "macao",
+    "isFeatured": false,
+    "theme": "default",
+    "intro": "待补充",
+    "coverImage": "/images/cities/macao.jpg"
+  }
+]

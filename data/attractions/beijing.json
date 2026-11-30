@@ -1,0 +1,274 @@
+[
+  {
+    "id": "beijing-gugong",
+    "cityId": "beijing",
+    "name": "故宫博物院",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/beijing/beijing-gugong-main.jpg",
+      "alt": "故宫博物院 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "beijing-mutianyu",
+    "cityId": "beijing",
+    "name": "慕田峪长城",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/beijing/beijing-mutianyu-main.jpg",
+      "alt": "慕田峪长城 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "beijing-yiheyuan",
+    "cityId": "beijing",
+    "name": "颐和园",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/beijing/beijing-yiheyuan-main.jpg",
+      "alt": "颐和园 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "beijing-tiantan",
+    "cityId": "beijing",
+    "name": "天坛公园",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/beijing/beijing-tiantan-main.jpg",
+      "alt": "天坛公园 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "beijing-yuanmingyuan",
+    "cityId": "beijing",
+    "name": "圆明园",
+    "category": "classic",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/beijing/beijing-yuanmingyuan-main.jpg",
+      "alt": "圆明园 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "beijing-jingshan",
+    "cityId": "beijing",
+    "name": "景山公园",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/beijing/beijing-jingshan-main.jpg",
+      "alt": "景山公园 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "beijing-fahaisi",
+    "cityId": "beijing",
+    "name": "法海寺",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/beijing/beijing-fahaisi-main.jpg",
+      "alt": "法海寺 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "beijing-guanxiangtai",
+    "cityId": "beijing",
+    "name": "北京古观象台",
+    "category": "special",
+    "isFeatured": true,
+    "summary": "待补充",
+    "recommendation": "待补充",
+    "heroImage": {
+      "src": "/images/beijing/beijing-guanxiangtai-main.jpg",
+      "alt": "北京古观象台 景观照片",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [],
+    "photoTips": [],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    }
+  }
+]
