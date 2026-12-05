@@ -1,0 +1,20 @@
+[
+  {"provinceId":"sichuan","groups":[
+    {"id":"chengdu-center","name":"成都主城与近郊","description":"熊猫基地、武侯祠锦里与三圣花乡；主城内部也需预留交通。","attractionIds":["chengdu-panda-base","chengdu-wuhouci","chengdu-jinli","chengdu-sanshenghuaxiang"]},
+    {"id":"dujiangyan","name":"都江堰与青城山","description":"成都下辖县级市方向；水利景区与青城前山建议分别预留时间。","attractionIds":["chengdu-dujiangyan","chengdu-qingchengshan"]},
+    {"id":"anren","name":"大邑·安仁","description":"成都西郊的古镇与博物馆方向，适合单独安排一天。","attractionIds":["chengdu-anren"]},
+    {"id":"luodai","name":"龙泉驿·洛带","description":"成都东郊客家古镇方向，不宜与安仁按同一片区安排。","attractionIds":["chengdu-luodai"]}
+  ]},
+  {"provinceId":"zhejiang","groups":[
+    {"id":"westlake","name":"西湖水岸","description":"湖滨、雷峰塔与杨公堤园林；按局部湖岸慢游。","attractionIds":["hangzhou-xihu","hangzhou-leifengta","hangzhou-guozhuang"]},
+    {"id":"tianzhu","name":"灵隐天竺","description":"寺院与山林方向，出行前确认灵隐飞来峰预约。","attractionIds":["hangzhou-lingyinsi","hangzhou-faxisi"]},
+    {"id":"tea-hills","name":"茶乡与竹林","description":"龙井村、云栖竹径分别留出步行与接驳时间。","attractionIds":["hangzhou-longjingcun","hangzhou-yunqi"]},
+    {"id":"xixi","name":"西溪湿地","description":"城西湿地适合半日慢游，船票与景区票务分别确认。","attractionIds":["hangzhou-xixi"]}
+  ]},
+  {"provinceId":"shaanxi","groups":[
+    {"id":"xian-old-town","name":"西安古城","description":"城墙、广仁寺与小雁塔方向；博物馆确认开放日。","attractionIds":["xian-chengqiang","xian-guangrensi","xian-xiaoyanta"]},
+    {"id":"qujiang","name":"小寨与曲江","description":"陕历博、大雁塔与不夜城；把夜景留到傍晚。","attractionIds":["xian-shaanxi-history-museum","xian-dayanta","xian-datangbuyecheng"]},
+    {"id":"lintong","name":"临潼·秦陵","description":"西安东郊方向，兵马俑参观与市区交通需预留较长时间。","attractionIds":["xian-qinshihuang"]},
+    {"id":"hanyangling","name":"秦汉新城·汉阳陵","description":"咸阳方向的北郊目的地，与临潼方向不同。","attractionIds":["xian-hanyangling"]}
+  ]}
+]

@@ -1,0 +1,98 @@
+[
+  {
+    "cityId": "shanghai",
+    "tagline": "江岸天际线，也有转角小巷。",
+    "attractionIds": [
+      "shanghai-waitan",
+      "shanghai-yuyuan",
+      "shanghai-bowuguan",
+      "shanghai-zhujiajiao",
+      "shanghai-tianzifang",
+      "shanghai-dongfangmingzhu"
+    ]
+  },
+  {
+    "cityId": "suzhou",
+    "tagline": "在园林与河街之间慢下来。",
+    "attractionIds": [
+      "suzhou-zhuozhengyuan",
+      "suzhou-huqiu",
+      "suzhou-pingjianglu",
+      "suzhou-liuyuan",
+      "suzhou-shantangjie",
+      "suzhou-bowuguan"
+    ]
+  },
+  {
+    "cityId": "xiamen",
+    "tagline": "把海风、街区与人文一起收藏。",
+    "attractionIds": [
+      "xiamen-gulangyu",
+      "xiamen-zhiwuyuan",
+      "xiamen-huandaolu",
+      "xiamen-shapowei",
+      "xiamen-jimeixuecun",
+      "xiamen-nanputuo"
+    ]
+  },
+  {
+    "cityId": "dali",
+    "tagline": "在苍山洱海之间留一点空白。",
+    "attractionIds": [
+      "dali-gucheng",
+      "dali-erhai",
+      "dali-chongshengsi",
+      "dali-xizhou",
+      "dali-shuanglang",
+      "dali-cangshan"
+    ]
+  },
+  {
+    "cityId": "guangzhou",
+    "tagline": "从江畔地标走进岭南街巷。",
+    "attractionIds": [
+      "guangzhou-guangzhouta",
+      "guangzhou-chenjiaci",
+      "guangzhou-shamian",
+      "guangzhou-yongqingfang",
+      "guangzhou-yuexiugongyuan",
+      "guangzhou-baiyunshan"
+    ]
+  },
+  {
+    "cityId": "wuhan",
+    "tagline": "把江湖风景与历史街区串起来。",
+    "attractionIds": [
+      "wuhan-huanghelou",
+      "wuhan-donghu",
+      "wuhan-hubei-bowuguan",
+      "wuhan-qingchuange",
+      "wuhan-gudesi",
+      "wuhan-lihuangpilu"
+    ]
+  },
+  {
+    "cityId": "qingdao",
+    "tagline": "沿着海岸，把老城与新城慢慢看。",
+    "attractionIds": [
+      "qingdao-zhanqiao",
+      "qingdao-badaguan",
+      "qingdao-laoshan",
+      "qingdao-wusiguangchang",
+      "qingdao-xiaoyushan",
+      "qingdao-aofanzhongxin"
+    ]
+  },
+  {
+    "cityId": "zhangjiajie",
+    "tagline": "看峰林，也给山水与文化留时间。",
+    "attractionIds": [
+      "zhangjiajie-senlingongyuan",
+      "zhangjiajie-tianmenshan",
+      "zhangjiajie-huanglongdong",
+      "zhangjiajie-baofenghu",
+      "zhangjiajie-daxiagu",
+      "zhangjiajie-tujiafengqingyuan"
+    ]
+  }
+]

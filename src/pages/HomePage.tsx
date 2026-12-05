@@ -75,6 +75,7 @@ export default function HomePage() {
           <Link to="/explore">
             <Button className="px-10 py-4 text-base">开始探索</Button>
           </Link>
+          <Link to="/plans" className="mt-5 block min-h-11 p-3 text-sm text-foreground/80">继续我的旅行计划</Link>
         </motion.div>
       </div>
 

@@ -107,8 +107,8 @@
     "name": "鼓浪屿",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "与厦门岛隔海相望的岛屿目的地，适合步行感受建筑与海边环境。",
+    "recommendation": "适合愿意为上岛、散步和返程留出完整时间的人。",
     "heroImage": {
       "src": "/images/cities/xiamen.jpg",
       "alt": "厦门 城市代表图",
@@ -123,8 +123,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "挑选一段开放街巷慢行",
+      "在公共海岸空间观察岛与城市的关系"
+    ],
+    "photoTips": [
+      "留意建筑与街巷的层次，不进入非开放院落。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -133,6 +138,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "xm-guide"
+      ],
+      "planningNote": "上岛航线、码头与船票需单独核对，勿套用历史时刻。"
     }
   },
   {
@@ -141,8 +153,8 @@
     "name": "厦门园林植物园",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "厦门的植物园旅行候选地，提供园区参观及相关预约服务。",
+    "recommendation": "适合喜欢植物观察、希望按体力选择步道的人。",
     "heroImage": {
       "src": "/images/cities/xiamen.jpg",
       "alt": "厦门 城市代表图",
@@ -157,8 +169,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "根据园内导览选择感兴趣的植物区域",
+      "为步行、休息和补水预留时间"
+    ],
+    "photoTips": [
+      "尊重植物保护提示，不离开允许通行的步道。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -167,6 +184,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "xm-garden"
+      ],
+      "planningNote": "不同入口与园内路程有差别，出发前查看官方导览。"
     }
   },
   {
@@ -175,8 +199,8 @@
     "name": "环岛路",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "厦门集观光与休闲于一体的滨海沿线空间，适合分段体验海景。",
+    "recommendation": "适合希望在城市行程中加入一段海边散步的人。",
     "heroImage": {
       "src": "/images/cities/xiamen.jpg",
       "alt": "厦门 城市代表图",
@@ -191,8 +215,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "只选择一段开放海岸线步行",
+      "给休息与看海留出空白时间"
+    ],
+    "photoTips": [
+      "在安全步道上拍海面，不在行车道停留。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -201,6 +230,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "xm-guide"
+      ],
+      "planningNote": "环岛路范围较长，不将整条路当作一个短距离点位。"
     }
   },
   {
@@ -311,8 +347,8 @@
     "name": "广州塔",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "广州珠江沿岸的城市地标，可与滨江空间一起安排观景。",
+    "recommendation": "适合第一次来广州、想认识现代城市轮廓的人。",
     "heroImage": {
       "src": "/images/cities/guangzhou.jpg",
       "alt": "广州 城市代表图",
@@ -327,8 +363,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "在开放滨江空间欣赏地标",
+      "如计划登塔，先选择对应参观项目"
+    ],
+    "photoTips": [
+      "远眺与近景有不同视角，避免在通道上长时间架设器材。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -337,6 +378,14 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "gz-routes",
+        "gz-list"
+      ],
+      "planningNote": "外观欣赏、登塔与其他项目的票务不相同。"
     }
   },
   {
@@ -345,8 +394,8 @@
     "name": "陈家祠",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "广州荔湾的历史文化与文博参观目的地。",
+    "recommendation": "适合对传统建筑细节和岭南文化感兴趣的人。",
     "heroImage": {
       "src": "/images/cities/guangzhou.jpg",
       "alt": "广州 城市代表图",
@@ -361,8 +410,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "按现场动线观察建筑与展陈",
+      "为感兴趣的装饰细节留出停留时间"
+    ],
+    "photoTips": [
+      "观察细节时保持距离，遵循文物拍摄规定。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -371,6 +425,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "gz-list"
+      ],
+      "planningNote": "展陈与开放安排以场馆公告为准。"
     }
   },
   {
@@ -379,8 +440,8 @@
     "name": "沙面",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "广州荔湾的城市街区目的地，可与西关文化体验分段搭配。",
+    "recommendation": "适合以城市漫步和建筑观察为主题的人。",
     "heroImage": {
       "src": "/images/cities/guangzhou.jpg",
       "alt": "广州 城市代表图",
@@ -395,8 +456,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "沿开放的公共街巷慢行，观察街区生活",
+      "观察街区建筑与绿荫步道"
+    ],
+    "photoTips": [
+      "拍摄时给居民与行人留出通道。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -405,6 +471,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "gz-routes"
+      ],
+      "planningNote": "并非每一幢建筑都对外开放。"
     }
   },
   {
@@ -923,8 +996,8 @@
     "name": "黄鹤楼",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "武汉的历史文化景观，可作为认识江城的一处城市地标。",
+    "recommendation": "适合将古建文化与城市观察放在一段行程里。",
     "heroImage": {
       "src": "/images/cities/wuhan.jpg",
       "alt": "武汉 城市代表图",
@@ -939,8 +1012,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "结合现场介绍认识楼阁文化",
+      "在开放观景空间观察城市与江面"
+    ],
+    "photoTips": [
+      "天气影响远景效果，拍摄时勿在台阶上停留。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -949,6 +1027,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "wh-list"
+      ],
+      "planningNote": "白天参观与夜间活动应分别确认，不默认同一票务。"
     }
   },
   {
@@ -957,8 +1042,8 @@
     "name": "东湖",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "武汉的湖泊风景区，可从开放岸段分区域安排休闲体验。",
+    "recommendation": "适合愿意放慢行程、为自然环境留出时间的人。",
     "heroImage": {
       "src": "/images/cities/wuhan.jpg",
       "alt": "武汉 城市代表图",
@@ -973,8 +1058,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "选择一个开放片区慢行",
+      "把休息与看湖安排进当天计划"
+    ],
+    "photoTips": [
+      "从公共步道拍摄湖面，不进入未开放区域。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -983,6 +1073,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "wh-list"
+      ],
+      "planningNote": "东湖范围较大，先选择片区再安排交通。"
     }
   },
   {
@@ -991,8 +1088,8 @@
     "name": "湖北省博物馆",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "武汉东湖区域的文博参观目的地，可通过展览了解湖北文化。",
+    "recommendation": "适合给旅行安排一段室内看展时间的人。",
     "heroImage": {
       "src": "/images/cities/wuhan.jpg",
       "alt": "武汉 城市代表图",
@@ -1007,8 +1104,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "按兴趣选择重点展厅，留出阅读展签的时间",
+      "先看展览介绍，再决定参观顺序"
+    ],
+    "photoTips": [
+      "遵守展厅拍摄规定，不使用闪光灯。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1017,6 +1119,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "wh-list"
+      ],
+      "planningNote": "预约和临时展览以博物馆官方公告为准。"
     }
   },
   {
@@ -1025,8 +1134,8 @@
     "name": "张家界国家森林公园",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以石英砂岩峰林为代表的自然旅行目的地，属于武陵源游览体系。",
+    "recommendation": "适合愿意为山地游览预留较充裕时间的人。",
     "heroImage": {
       "src": "/images/cities/zhangjiajie.jpg",
       "alt": "张家界 城市代表图",
@@ -1041,8 +1150,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "按兴趣选择已开放的峰林游览区域",
+      "结合官方导览安排步行与休息"
+    ],
+    "photoTips": [
+      "只在正式观景平台取景，不攀越护栏。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1051,6 +1165,14 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "zjj-city",
+        "zjj-culture"
+      ],
+      "planningNote": "景区范围较大，天门山是另一处独立景区，不要混排为同一入口。"
     }
   },
   {
@@ -1059,8 +1181,8 @@
     "name": "天门山",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "位于张家界城区南侧的山岳景区，天门洞是其代表性自然景观。",
+    "recommendation": "适合想体验山地景观、能接受登高环境的人。",
     "heroImage": {
       "src": "/images/cities/zhangjiajie.jpg",
       "alt": "张家界 城市代表图",
@@ -1075,8 +1197,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "按官方开放线路欣赏山岳景观",
+      "在允许区域观察天门洞"
+    ],
+    "photoTips": [
+      "山中云雾会改变视野，不为拍照靠近危险边缘。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1085,6 +1212,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "zjj-tianmen"
+      ],
+      "planningNote": "线路、交通方式与开放情况需确认，与武陵源分开安排。"
     }
   },
   {
@@ -1093,8 +1227,8 @@
     "name": "黄龙洞",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以喀斯特溶洞空间与洞穴景观为特色的张家界旅行目的地。",
+    "recommendation": "适合对地质景观感兴趣、想观察不同山水形态的人。",
     "heroImage": {
       "src": "/images/cities/zhangjiajie.jpg",
       "alt": "张家界 城市代表图",
@@ -1109,8 +1243,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "按开放动线观察溶洞景观",
+      "结合现场讲解认识岩溶空间"
+    ],
+    "photoTips": [
+      "遵守洞内拍摄提示，留意台阶和湿滑地面。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1119,6 +1258,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "zjj-city"
+      ],
+      "planningNote": "洞内具体游览项目与动线以景区安排为准。"
     }
   },
   {
@@ -1127,8 +1273,8 @@
     "name": "拙政园",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "苏州古典园林代表之一，以池水、园景与传统建筑构成游园层次。",
+    "recommendation": "适合希望在一座园林里细看江南造园趣味的人。",
     "heroImage": {
       "src": "/images/cities/suzhou.jpg",
       "alt": "苏州 城市代表图",
@@ -1143,8 +1289,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "沿园内动线观察水与建筑的关系",
+      "选择一个庭院停留，少赶几个拍照点"
+    ],
+    "photoTips": [
+      "用廊窗或树枝形成画面前景，遵守现场规定。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1153,6 +1304,14 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sz-heritage",
+        "sz-list"
+      ],
+      "planningNote": "先确认预约与入园安排，再搭配周边行程。"
     }
   },
   {
@@ -1161,8 +1320,8 @@
     "name": "虎丘",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "苏州虎丘山风景名胜区，以虎丘云岩寺塔等历史景观为线索。",
+    "recommendation": "适合把轻量步行与古迹观察安排在一起。",
     "heroImage": {
       "src": "/images/cities/suzhou.jpg",
       "alt": "苏州 城市代表图",
@@ -1177,8 +1336,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "沿开放步道观察山丘与古塔",
+      "关注现场解说，了解历史景观"
+    ],
+    "photoTips": [
+      "在开放区域寻找塔与树木的层次，勿攀越护栏。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1187,6 +1351,14 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sz-list",
+        "sz-heritage"
+      ],
+      "planningNote": "含台阶路段，按体力选择步行范围。"
     }
   },
   {
@@ -1195,8 +1367,8 @@
     "name": "平江路",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "苏州古城的历史文化街区，是沿河认识城市生活的一条线索。",
+    "recommendation": "适合喜欢步行、街巷与水岸氛围的旅行者。",
     "heroImage": {
       "src": "/images/cities/suzhou.jpg",
       "alt": "苏州 城市代表图",
@@ -1211,8 +1383,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "顺着开放河街慢走一段",
+      "给支巷与休息留出弹性时间"
+    ],
+    "photoTips": [
+      "拍摄街巷时避免近距离打扰居民。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1221,6 +1398,14 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sz-heritage",
+        "sz-city"
+      ],
+      "planningNote": "街区与沿线收费场所分别确认，不以整条街统一票务。"
     }
   },
   {
@@ -1637,8 +1822,8 @@
     "name": "栈桥",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "青岛湾的滨海地标，桥与回澜阁共同构成海岸景观。",
+    "recommendation": "适合用一段看海步行开始认识青岛的人。",
     "heroImage": {
       "src": "/images/cities/qingdao.jpg",
       "alt": "青岛 城市代表图",
@@ -1653,8 +1838,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "在开放岸段观察栈桥轮廓",
+      "在允许通行时沿桥感受海湾"
+    ],
+    "photoTips": [
+      "留意海风和湿滑路面，拍摄时勿靠近危险水边。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1663,6 +1853,14 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "qd-coast",
+        "qd-city"
+      ],
+      "planningNote": "大风浪或现场管理可能影响桥面通行。"
     }
   },
   {
@@ -1671,8 +1869,8 @@
     "name": "八大关",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以历史建筑群与滨海环境为特色的青岛街区目的地。",
+    "recommendation": "适合喜欢建筑、树影和慢步行的人。",
     "heroImage": {
       "src": "/images/cities/qingdao.jpg",
       "alt": "青岛 城市代表图",
@@ -1687,8 +1885,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "沿开放道路观察建筑风貌",
+      "挑选一段安静街巷慢慢走"
+    ],
+    "photoTips": [
+      "不进入私人院落，给住户和车辆留出通道。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1697,6 +1900,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "qd-coast"
+      ],
+      "planningNote": "建筑内部是否开放需逐处确认。"
     }
   },
   {
@@ -1705,8 +1915,8 @@
     "name": "崂山",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "青岛山海相连的山地目的地，不同游览区呈现不同自然与文化景观。",
+    "recommendation": "适合想把海岸城市旅行延伸到山林的人。",
     "heroImage": {
       "src": "/images/cities/qingdao.jpg",
       "alt": "青岛 城市代表图",
@@ -1721,8 +1931,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "先选择一个开放游览区",
+      "根据体力安排山路与观景停留"
+    ],
+    "photoTips": [
+      "只在允许的观景位置拍摄，不涉险靠近岩壁。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1731,6 +1946,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "qd-mountain"
+      ],
+      "planningNote": "各游览区入口和交通不同，勿将全山当作一个短程景点。"
     }
   },
   {
@@ -1841,8 +2063,8 @@
     "name": "大理古城",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "大理的人文旅行入口，可从街巷与白族民居文化认识古城。",
+    "recommendation": "适合以慢行和文化体验为主安排旅程的人。",
     "heroImage": {
       "src": "/images/cities/dali.jpg",
       "alt": "大理 城市代表图",
@@ -1857,8 +2079,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "留意街巷中的民居装饰细节",
+      "按兴趣了解白族扎染与地方手工艺"
+    ],
+    "photoTips": [
+      "拍摄民居或人物前先征求同意。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1867,6 +2094,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "dl-culture"
+      ],
+      "planningNote": "手工体验需单独确认经营与预约，不保证随到随参加。"
     }
   },
   {
@@ -1875,8 +2109,8 @@
     "name": "洱海",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "大理山水旅行的重要湖泊目的地，可从开放岸段欣赏湖山关系。",
+    "recommendation": "适合想把看湖、休息与轻量步行放在一起的人。",
     "heroImage": {
       "src": "/images/cities/dali.jpg",
       "alt": "大理 城市代表图",
@@ -1891,8 +2125,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "选择一处开放湖岸停留",
+      "为不同岸段之间的转移预留时间"
+    ],
+    "photoTips": [
+      "在允许停留的位置取景，不进入生态保护区域。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1901,6 +2140,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "dl-road"
+      ],
+      "planningNote": "环湖跨度较大，交通与岸段通行安排分别确认。"
     }
   },
   {
@@ -1909,8 +2155,8 @@
     "name": "崇圣寺三塔",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "位于大理古城西北方向的历史文化景观，可在苍山洱海背景中认识三塔。",
+    "recommendation": "适合对古迹、建筑与山水关系感兴趣的旅行者。",
     "heroImage": {
       "src": "/images/cities/dali.jpg",
       "alt": "大理 城市代表图",
@@ -1925,8 +2171,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "在开放区域观察三塔组合",
+      "结合景区解说了解历史文化"
+    ],
+    "photoTips": [
+      "在公共观景区域拍塔与远山，遵守现场规定。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -1935,6 +2186,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "dl-pagodas"
+      ],
+      "planningNote": "景区参观与古城步行分开预留时间。"
     }
   },
   {
@@ -2555,8 +2813,8 @@
     "name": "外滩",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "黄浦江畔的城市步行空间，可以对望陆家嘴天际线与沿江历史建筑。",
+    "recommendation": "适合把城市建筑与江岸散步安排在同一段旅程里。",
     "heroImage": {
       "src": "/images/cities/shanghai.jpg",
       "alt": "上海 城市代表图",
@@ -2571,8 +2829,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "沿开放步道观察沿江建筑立面",
+      "选择一段江岸慢行，留时间看城市变化"
+    ],
+    "photoTips": [
+      "用江面作前景，避免在拥挤位置停留拍摄。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -2581,6 +2844,14 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sh-city",
+        "sh-spots"
+      ],
+      "planningNote": "夜景受天气与照明安排影响，不保证每天相同。"
     }
   },
   {
@@ -2589,8 +2860,8 @@
     "name": "豫园",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "上海老城厢中的江南古典园林，以山石、池水与传统建筑组织游园空间。",
+    "recommendation": "适合喜欢园林细节、愿意放慢节奏观察的人。",
     "heroImage": {
       "src": "/images/cities/shanghai.jpg",
       "alt": "上海 城市代表图",
@@ -2605,8 +2876,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "沿园内步道欣赏山石与庭院",
+      "留意门窗取景与建筑之间的层次"
+    ],
+    "photoTips": [
+      "尝试从门洞框取庭院，尊重现场拍摄提示。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -2615,6 +2891,13 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sh-city"
+      ],
+      "planningNote": "园林游览与周边商业街是不同体验，票务分别确认。"
     }
   },
   {
@@ -2623,8 +2906,8 @@
     "name": "上海博物馆",
     "category": "classic",
     "isFeatured": false,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以中国古代艺术藏品与专题展览为核心的文博目的地。",
+    "recommendation": "适合安排一段专注看展的室内时光。",
     "heroImage": {
       "src": "/images/cities/shanghai.jpg",
       "alt": "上海 城市代表图",
@@ -2639,8 +2922,13 @@
       "x": 0.5,
       "y": 0.5
     },
-    "experiences": [],
-    "photoTips": [],
+    "experiences": [
+      "按兴趣选择一至两个展览慢看",
+      "先浏览展览介绍，再决定参观重点"
+    ],
+    "photoTips": [
+      "拍摄前查看各展厅规则，不使用闪光灯。"
+    ],
     "nearbyFood": [],
     "practicalInfo": {
       "address": "待核实",
@@ -2649,6 +2937,14 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sh-spots",
+        "sh-city"
+      ],
+      "planningNote": "人民广场馆与东馆地址不同，按展览确认馆区。"
     }
   },
   {
@@ -2955,6 +3251,1117 @@
       "transport": "待核实",
       "duration": "待核实",
       "notice": "门票及开放时间以景区官方公告为准"
+    }
+  },
+  {
+    "id": "shanghai-zhujiajiao",
+    "cityId": "shanghai",
+    "name": "朱家角古镇",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "上海青浦的古镇旅行候选地，适合将水乡步行单独安排。",
+    "recommendation": "适合想从市区节奏切换到古镇慢行的旅行者。",
+    "heroImage": {
+      "src": "/images/cities/shanghai.jpg",
+      "alt": "朱家角古镇 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "沿开放街巷寻找水岸视角",
+      "在行程中预留来回交通时间"
+    ],
+    "photoTips": [
+      "尽量在公共步道取景，不进入居民私人空间。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sh-list"
+      ],
+      "planningNote": "距离市中心较远，不建议与多个市区场馆紧密连排。"
+    }
+  },
+  {
+    "id": "shanghai-tianzifang",
+    "cityId": "shanghai",
+    "name": "田子坊",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "上海黄浦的特色街区，适合以巷弄漫步与城市观察为主题。",
+    "recommendation": "适合不赶景点、想在街巷中停停走走的人。",
+    "heroImage": {
+      "src": "/images/cities/shanghai.jpg",
+      "alt": "田子坊 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "在开放巷道里感受街区尺度",
+      "把购物与休息留作可自由取舍的安排"
+    ],
+    "photoTips": [
+      "在窄巷拍摄时给通行者留出位置。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sh-city"
+      ],
+      "planningNote": "店铺营业与展陈随经营安排变化。"
+    }
+  },
+  {
+    "id": "shanghai-dongfangmingzhu",
+    "cityId": "shanghai",
+    "name": "东方明珠",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "位于浦东陆家嘴的城市地标，可与黄浦江两岸景观一起认识上海。",
+    "recommendation": "适合第一次来上海、想收藏城市天际线印象的人。",
+    "heroImage": {
+      "src": "/images/cities/shanghai.jpg",
+      "alt": "东方明珠 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "从公共滨江空间观察地标轮廓",
+      "如计划登塔，先查具体参观项目"
+    ],
+    "photoTips": [
+      "阴晴会影响远景通透度，江岸平视也能取景。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sh-spots"
+      ],
+      "planningNote": "外观欣赏与塔内参观不同，登塔票务另行确认。"
+    }
+  },
+  {
+    "id": "suzhou-liuyuan",
+    "cityId": "suzhou",
+    "name": "留园",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "被列入苏州古典园林文化遗产的园林目的地。",
+    "recommendation": "适合想比较不同园林空间、细看庭院组合的人。",
+    "heroImage": {
+      "src": "/images/cities/suzhou.jpg",
+      "alt": "留园 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "观察厅堂、廊道与庭院转换",
+      "按兴趣选择几处园景慢慢欣赏"
+    ],
+    "photoTips": [
+      "通过门框取景，等待前景行人通过。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sz-heritage",
+        "sz-list"
+      ],
+      "planningNote": "与其他园林之间需另留交通时间。"
+    }
+  },
+  {
+    "id": "suzhou-shantangjie",
+    "cityId": "suzhou",
+    "name": "山塘街",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "苏州山塘历史文化街区，以沿河街巷串起古城印象。",
+    "recommendation": "适合在行程中安排一段不赶路的古城漫步。",
+    "heroImage": {
+      "src": "/images/cities/suzhou.jpg",
+      "alt": "山塘街 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "沿公共街巷观察河街关系",
+      "把沿线停留交给当天兴趣决定"
+    ],
+    "photoTips": [
+      "以桥与水面构图，不阻塞桥面通道。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sz-heritage"
+      ],
+      "planningNote": "夜间氛围和店铺营业受实际安排影响。"
+    }
+  },
+  {
+    "id": "suzhou-bowuguan",
+    "cityId": "suzhou",
+    "name": "苏州博物馆",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "了解苏州历史典藏与地方文化的文博目的地。",
+    "recommendation": "适合用一段看展时间为古城旅行增加背景。",
+    "heroImage": {
+      "src": "/images/cities/suzhou.jpg",
+      "alt": "苏州博物馆 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "从感兴趣的展览选择参观重点",
+      "将展厅解说与古城所见相互对照"
+    ],
+    "photoTips": [
+      "室内拍摄先查看展厅规定，避免影响他人。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "sz-city"
+      ],
+      "planningNote": "本馆与西馆需区分，按预约信息确认前往地点。"
+    }
+  },
+  {
+    "id": "xiamen-shapowei",
+    "cityId": "xiamen",
+    "name": "沙坡尾",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "厦门厦港片区的街区目的地，适合以港湾与城市更新为线索漫步。",
+    "recommendation": "适合想从街巷中认识厦门另一面的人。",
+    "heroImage": {
+      "src": "/images/cities/xiamen.jpg",
+      "alt": "沙坡尾 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "沿开放港湾街区步行观察",
+      "按兴趣选择沿线文化与休闲空间"
+    ],
+    "photoTips": [
+      "利用水岸与街巷前景构图，注意通行。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "xm-guide"
+      ],
+      "planningNote": "具体店铺、展览与活动以当天开放为准。"
+    }
+  },
+  {
+    "id": "xiamen-jimeixuecun",
+    "cityId": "xiamen",
+    "name": "集美学村",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "厦门集美的人文旅行目的地，可围绕侨乡与嘉庚文化认识街区。",
+    "recommendation": "适合对侨乡历史和城市人文感兴趣的人。",
+    "heroImage": {
+      "src": "/images/cities/xiamen.jpg",
+      "alt": "集美学村 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "在允许开放的公共区域观察建筑",
+      "按兴趣了解嘉庚文化相关介绍"
+    ],
+    "photoTips": [
+      "从公共空间取景，不进入未开放教学区域。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "xm-jimei",
+        "xm-guide"
+      ],
+      "planningNote": "学村不是统一开放的校园景区，校内访问规则需分别确认。"
+    }
+  },
+  {
+    "id": "xiamen-nanputuo",
+    "cityId": "xiamen",
+    "name": "南普陀寺",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "位于厦门岛南部五老峰下的寺院，是闽南佛教文化目的地之一。",
+    "recommendation": "适合愿意安静参观、了解地方宗教文化的人。",
+    "heroImage": {
+      "src": "/images/cities/xiamen.jpg",
+      "alt": "南普陀寺 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "在开放区域按参观动线慢行",
+      "留意寺院建筑与山体之间的关系"
+    ],
+    "photoTips": [
+      "先确认现场是否允许拍摄，尊重宗教礼仪。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "xm-guide"
+      ],
+      "planningNote": "参观、登山与临时活动安排以寺院公告为准。"
+    }
+  },
+  {
+    "id": "dali-xizhou",
+    "cityId": "dali",
+    "name": "喜洲古镇",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "以白族民居与地方非遗文化为线索的大理古镇目的地。",
+    "recommendation": "适合想深入观察民居、体验地方文化的人。",
+    "heroImage": {
+      "src": "/images/cities/dali.jpg",
+      "alt": "喜洲古镇 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "观察开放区域里的白族民居",
+      "按兴趣了解喜洲粑粑与三道茶文化"
+    ],
+    "photoTips": [
+      "不要为拍照进入私人院落或踩踏田地。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "dl-culture"
+      ],
+      "planningNote": "田园景观随季节变化，不保证有特定作物与色彩。"
+    }
+  },
+  {
+    "id": "dali-shuanglang",
+    "cityId": "dali",
+    "name": "双廊",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "大理环洱海旅行中的古镇目的地，可作为独立的一段湖岸停留。",
+    "recommendation": "适合想在湖边放慢行程、减少赶路的人。",
+    "heroImage": {
+      "src": "/images/cities/dali.jpg",
+      "alt": "双廊 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "在开放街巷与岸段分段慢行",
+      "给看湖和休息留出弹性安排"
+    ],
+    "photoTips": [
+      "在公共岸段拍摄，勿占用道路拍照。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "dl-road"
+      ],
+      "planningNote": "与大理古城在不同区域，应预留跨区域交通时间。"
+    }
+  },
+  {
+    "id": "dali-cangshan",
+    "cityId": "dali",
+    "name": "苍山",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "与洱海共同构成大理山水背景的山地目的地。",
+    "recommendation": "适合想在湖岸之外加入山林体验的人。",
+    "heroImage": {
+      "src": "/images/cities/dali.jpg",
+      "alt": "苍山 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "根据体力选择已开放的游览范围",
+      "上山前查看天气与官方游览提示"
+    ],
+    "photoTips": [
+      "以开放观景位置为准，勿为取景靠近未设防护的边缘。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "dl-road"
+      ],
+      "planningNote": "山地天气和运营安排会变化，勿把多条上山线路混为一条。"
+    }
+  },
+  {
+    "id": "guangzhou-yongqingfang",
+    "cityId": "guangzhou",
+    "name": "永庆坊",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "西关永庆坊旅游区中的街区旅行目的地，适合认识西关文化。",
+    "recommendation": "适合喜欢沿街步行、自由选择文化体验的人。",
+    "heroImage": {
+      "src": "/images/cities/guangzhou.jpg",
+      "alt": "永庆坊 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "在公共街巷感受西关街区",
+      "可把粤剧艺术博物馆作为另一个候选点"
+    ],
+    "photoTips": [
+      "避免占用窄巷拍摄，尊重居民生活。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "gz-routes"
+      ],
+      "planningNote": "街区、展馆与具体活动开放规则分别确认。"
+    }
+  },
+  {
+    "id": "guangzhou-yuexiugongyuan",
+    "cityId": "guangzhou",
+    "name": "越秀公园",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "广州市区的公园旅行候选地，列入文旅部门的越秀主题线路。",
+    "recommendation": "适合在城市观光之间插入一段绿地步行与休息。",
+    "heroImage": {
+      "src": "/images/cities/guangzhou.jpg",
+      "alt": "越秀公园 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "按体力选择公园开放步道",
+      "在树荫下休息，调整当天旅行节奏"
+    ],
+    "photoTips": [
+      "在开放园路取景，不进入围护绿地。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "gz-routes",
+        "gz-list"
+      ],
+      "planningNote": "园内不同点位路程有差别，先查看现场导览。"
+    }
+  },
+  {
+    "id": "guangzhou-baiyunshan",
+    "cityId": "guangzhou",
+    "name": "白云山",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "广州的山地风景名胜区，是城市自然休闲旅行的候选目的地。",
+    "recommendation": "适合想从街区切换到山林步行的旅行者。",
+    "heroImage": {
+      "src": "/images/cities/guangzhou.jpg",
+      "alt": "白云山 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "根据体力选择已开放的山路",
+      "留出补水、休息和返程时间"
+    ],
+    "photoTips": [
+      "在开放步道与观景处拍摄，避免堵塞山路。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "gz-list",
+        "gz-routes"
+      ],
+      "planningNote": "不同入口与线路距离不同，出发前确认游览范围。"
+    }
+  },
+  {
+    "id": "wuhan-qingchuange",
+    "cityId": "wuhan",
+    "name": "晴川阁",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "位于汉阳龟山东麓江边的古建筑参观区域，也是大禹文化博物馆所在地。",
+    "recommendation": "适合将江岸景观与文化参观结合起来。",
+    "heroImage": {
+      "src": "/images/cities/wuhan.jpg",
+      "alt": "晴川阁 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "在开放区域观察临江建筑",
+      "按兴趣了解大禹文化与武汉治水史展陈"
+    ],
+    "photoTips": [
+      "用江面与建筑形成层次，不攀越临江护栏。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "wh-qingchuan"
+      ],
+      "planningNote": "具体开放与展览信息以管理方公告为准。"
+    }
+  },
+  {
+    "id": "wuhan-gudesi",
+    "cityId": "wuhan",
+    "name": "古德寺",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "武汉城市人文旅行中的寺院目的地，可与汉口街区分段搭配。",
+    "recommendation": "适合对城市文化与安静参观感兴趣的人。",
+    "heroImage": {
+      "src": "/images/cities/wuhan.jpg",
+      "alt": "古德寺 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "按开放动线参观寺院空间",
+      "出发前了解现场参观礼仪"
+    ],
+    "photoTips": [
+      "确认允许拍摄的位置，尊重宗教活动与参观者。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "wh-streets"
+      ],
+      "planningNote": "参观安排与现场活动可能调整，出发前确认。"
+    }
+  },
+  {
+    "id": "wuhan-lihuangpilu",
+    "cityId": "wuhan",
+    "name": "黎黄陂路",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "汉口的历史街区，可在城市漫步中观察保留下来的历史建筑。",
+    "recommendation": "适合喜欢街头观察与建筑细节的旅行者。",
+    "heroImage": {
+      "src": "/images/cities/wuhan.jpg",
+      "alt": "黎黄陂路 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "沿公共街道观察建筑立面",
+      "与附近江岸空间分段安排慢行"
+    ],
+    "photoTips": [
+      "拍照时注意车辆，避免在路口或车道停留。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "wh-history",
+        "wh-streets"
+      ],
+      "planningNote": "街区不是统一经营场馆，具体建筑能否入内分别确认。"
+    }
+  },
+  {
+    "id": "qingdao-wusiguangchang",
+    "cityId": "qingdao",
+    "name": "五四广场",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "青岛滨海的城市广场，可作为了解现代海岸城市风貌的一站。",
+    "recommendation": "适合安排一段轻量散步、观景与休息的人。",
+    "heroImage": {
+      "src": "/images/cities/qingdao.jpg",
+      "alt": "五四广场 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "在开放公共空间观察广场地标",
+      "把附近滨海步行按体力分段安排"
+    ],
+    "photoTips": [
+      "用公共空间与城市背景构图，注意人群通行。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "qd-city",
+        "qd-coast"
+      ],
+      "planningNote": "灯光与活动安排以现场为准，不保证特定夜景。"
+    }
+  },
+  {
+    "id": "qingdao-xiaoyushan",
+    "cityId": "qingdao",
+    "name": "小鱼山公园",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "青岛的山头园林公园，是认识滨海老城景观的一处高点。",
+    "recommendation": "适合希望用轻量登高观察城市风貌的人。",
+    "heroImage": {
+      "src": "/images/cities/qingdao.jpg",
+      "alt": "小鱼山公园 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "沿开放园路登高，按体力安排中途休息",
+      "在观景位置辨认城市与海岸的关系"
+    ],
+    "photoTips": [
+      "从正式观景空间拍摄，勿攀爬栏杆。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "qd-city",
+        "qd-coast"
+      ],
+      "planningNote": "含登高与台阶，按体力决定是否前往。"
+    }
+  },
+  {
+    "id": "qingdao-aofanzhongxin",
+    "cityId": "qingdao",
+    "name": "奥帆中心",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "位于青岛浮山湾的帆船运动与滨海城市景观目的地。",
+    "recommendation": "适合对海洋、帆船运动和城市海岸感兴趣的人。",
+    "heroImage": {
+      "src": "/images/cities/qingdao.jpg",
+      "alt": "奥帆中心 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "沿开放公共空间观察港湾",
+      "按兴趣了解奥运帆船文化"
+    ],
+    "photoTips": [
+      "从安全公共岸段取景，勿进入限制通行的码头。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "qd-city"
+      ],
+      "planningNote": "出海与体验项目另有运营和天气条件，不包含在普通岸边散步中。"
+    }
+  },
+  {
+    "id": "zhangjiajie-baofenghu",
+    "cityId": "zhangjiajie",
+    "name": "宝峰湖",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "武陵源区域的湖泊型景区，以湖水与周围山峰构成山水景观。",
+    "recommendation": "适合想在峰林行程之外加入湖景体验的人。",
+    "heroImage": {
+      "src": "/images/cities/zhangjiajie.jpg",
+      "alt": "宝峰湖 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "在开放区域观察湖面与山峰",
+      "按官方安排选择适合自己的游览方式"
+    ],
+    "photoTips": [
+      "从安全岸段取景，勿将身体探出护栏或船外。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "zjj-lake"
+      ],
+      "planningNote": "游船与其他项目以运营方安排为准，恶劣天气可能调整。"
+    }
+  },
+  {
+    "id": "zhangjiajie-daxiagu",
+    "cityId": "zhangjiajie",
+    "name": "张家界大峡谷",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "位于张家界慈利县的峡谷景区，包含玻璃桥等不同游览项目。",
+    "recommendation": "适合对峡谷地貌与高空视角感兴趣的人。",
+    "heroImage": {
+      "src": "/images/cities/zhangjiajie.jpg",
+      "alt": "张家界大峡谷 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "按开放动线观察峡谷景观",
+      "提前确认自己选择的参观项目"
+    ],
+    "photoTips": [
+      "严格遵循项目拍摄与携物规则，不在狭窄通道停留。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "zjj-canyon"
+      ],
+      "planningNote": "峡谷步行与玻璃桥等项目不同，购票前看清包含范围。"
+    }
+  },
+  {
+    "id": "zhangjiajie-tujiafengqingyuan",
+    "cityId": "zhangjiajie",
+    "name": "土家风情园",
+    "category": "special",
+    "isFeatured": false,
+    "summary": "张家界的民俗文化旅行目的地，列入湖南文旅部门的民俗体验线路。",
+    "recommendation": "适合在自然风景行程中加入地方文化主题的人。",
+    "heroImage": {
+      "src": "/images/cities/zhangjiajie.jpg",
+      "alt": "土家风情园 · 城市代表图（非景点实拍）",
+      "sourceName": "待采集",
+      "sourceUrl": "",
+      "creator": "待采集",
+      "license": "待核实"
+    },
+    "gallery": [],
+    "coordinates": null,
+    "mapPosition": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "experiences": [
+      "结合现场介绍了解土家文化线索",
+      "把展览与开放体验按兴趣选择"
+    ],
+    "photoTips": [
+      "拍摄人物或表演前先确认是否允许。"
+    ],
+    "nearbyFood": [],
+    "practicalInfo": {
+      "address": "待核实",
+      "ticket": "待核实",
+      "openingHours": "待核实",
+      "transport": "待核实",
+      "duration": "待核实",
+      "notice": "门票及开放时间以景区官方公告为准"
+    },
+    "guide": {
+      "reviewedAt": "2026-12-02",
+      "sourceIds": [
+        "zjj-culture"
+      ],
+      "planningNote": "具体展陈与演出场次并不固定，以管理方公告为准。"
     }
   }
 ]

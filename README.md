@@ -1,73 +1,66 @@
 # 寻境中国 · Explore China
 
-一个电影感风格的中国旅游探索 Web 应用。以沉浸式首页、交互式全国地图与省份推荐为入口，带你探索中国的城市与景点。
+从全国地图发现目的地，再把景点排成可编辑的旅行计划。React + Vite + TypeScript 前端，Node.js 服务提供高德代理和 DeepSeek 行程规划。原目录已于 2026-12-05 同步最新功能并完成 TRAE 部署适配；现有 ChatGPT 线上站点保留。
 
-> 当前为第一版（T0–T1）：已完成首页与全国地图探索，城市深度探索（T2）待开发。
+**在 TRAE 中直接打开 `D:\items\explore-china`。** 详见 [TRAE 运行与部署说明](docs/trae-deployment.md)。
 
-## ✨ 功能特性
+[打开网站](https://xunjing-china-trip-planner.toastychameleon34.chatgpt.site/) · [收尾验收记录](docs/final-acceptance.md)
 
-- **沉浸式首页**：全屏风景、电影感排版与「开始探索」入口。
-- **全国地图**：SVG 渲染 34 个省级行政区，含南海诸岛与九段线。
-- **地图交互**：滚轮 / 按钮 / 双指缩放、拖拽平移（已人工验收）。
-- **省份探索**：悬停高亮与名称提示，点击选中打开推荐面板。
-- **省份推荐面板**：桌面端侧边抽屉、移动端底部抽屉，含代表城市与目的地简介。
-- **状态恢复**：进入城市再返回，省份选中与地图视图状态完整恢复。
+## 当前功能
 
-## 🛠 技术栈
+- 全国 34 个省级入口、34 座代表城市、151 个景点；支持搜索、省份选择和城市探索。
+- 城市及省域局部高德地图，按核实结果显示景点位置；行程页可查询当天实际道路路线与交通参考。
+- 34 座城市均有封面；150 个景点已有实拍，嶂石岩按用户选择保留“实拍待补”。图片保留来源、作者和许可记录。
+- AI 个性规划：选择目的地、天数、节奏、交通方式、景点与偏好，DeepSeek 返回每天主题、顺序和安排理由。
+- 按位置规划：无需 AI，仍可生成和编辑草稿。AI 失败会明确提示，不会将规则结果冒充 AI 结果。
+- 按天编辑、移动或增删景点、备注、标记已游览；自动保存到当前浏览器。
+- JSON 备份与导入、文字复制、HTML 导出与打印。当前验证范围见收尾验收记录。
 
-- **React** + **Vite** + **TypeScript**
-- **Tailwind CSS**（深色电影感主题）
-- **Framer Motion**（动画与过渡，遵循 `reduced-motion`）
-- **React Router**（路由与 `location.state` 状态传递）
-- **SVG + GeoJSON**（地图渲染与投影）
+## 本地启动
 
-## 🚀 快速开始
+开发及全部测试建议 Node.js 24。生产服务兼容 Node.js 20.19 及以上。在本项目目录运行；原 `.env.local` 会由服务端自动读取：
 
-```bash
-# 安装依赖
-npm install
-
-# 启动开发服务器（http://localhost:5173）
+```powershell
+npm ci
 npm run dev
+```
 
-# 类型检查
-npx tsc -b
+原项目私有配置使用以下变量，格式参见 `.env.example`；开发服务器读取 `.env.local` 和 `.dev.vars`，前者优先。密钥不要提交到仓库或发到聊天。
 
-# 生产构建
+| 变量 | 用途 |
+| --- | --- |
+| `VITE_AMAP_KEY` | 高德 Web JS API Key，本地开发使用 |
+| `AMAP_SECURITY_JS_CODE` | 对应高德安全密钥，仅服务端使用 |
+| `AI_API_KEY` | DeepSeek 密钥，仅服务端使用 |
+| `AI_BASE_URL` | 当前 `https://api.deepseek.com` |
+| `AI_MODEL` | 当前已验证 `deepseek-flash` |
+
+本地配置与线上环境变量独立，更换线上运行配置后需要重新部署。详见 [AI 配置说明](docs/ai-planner-setup.md)。GitHub 仓库包含 `public/images/` 图片与署名记录，克隆后可直接安装运行。真实密钥、本地配置、缓存、录屏和历史工作包不上传。
+
+## 检查与构建
+
+```powershell
+npm test
 npm run build
+npm run test:worker
+npm start
 ```
 
-## 📁 项目结构
+检查覆盖数据、图片、地图代理、行程规则、AI 输入输出、路由回退与真实导出模块。`test:worker` 在本目录验证 Node 生产服务，需先构建。`npm start` 提供页面和接口，使用 `PORT`（默认 3000）并监听 `0.0.0.0`。运行 `npm run deploy:prepare` 可生成无需安装前端依赖的完整部署产物 `work/trae-deploy`。
 
-```
-src/
-  app/          # 应用入口与路由
-  components/
-    map/        # 全国地图（ChinaMap）
-    panels/     # 省份推荐面板（ProvincePanel）
-    layout/     # 布局（Header / PageShell / ResponsiveDrawer）
-    ui/         # 基础 UI 组件
-  pages/        # 首页 / 全国地图 / 城市页 / 景点详情页
-  lib/          # 地理投影与工具函数
-  data/         # 数据加载与类型校验
-  types/        # TypeScript 类型定义
-  styles/       # 全局样式与主题变量
-data/           # 省份 / 城市 / 景点 JSON 数据
-public/images/  # 图片素材
-scripts/        # 数据校验脚本
-```
+| 目录 | 内容 |
+| --- | --- |
+| `src/pages/` | 首页、全国探索、城市、省域、景点与行程页面 |
+| `src/lib/` | 地图客户端、行程排序、存储、备份校验及导出 |
+| `worker/` | 高德代理、AI 请求校验、页面路由回退 |
+| `server/` | Node.js HTTP 服务、静态文件边界和私有配置加载 |
+| `data/` | 城市、景点、署名、规划参考与来源 |
+| `public/images/` | 本地图片及许可记录 |
+| `scripts/` | 配置、构建和自动检查 |
+| `docs/` | 当前验收与历史阶段记录 |
 
-## 📦 数据与图片来源
+## 使用边界
 
-- **地图数据**：基于用户提供的 GeoJSON（DataV.GeoAtlas，GCJ-02 坐标系），用于省级行政区边界渲染。
-- **图片素材**：存放于 `public/images/`，图片来源、作者与授权信息见各目录下的 `credits` 文件。
+计划目前只保存在当前浏览器，不跨设备同步，清理浏览器前请备份。AI 安排为可编辑建议，只能使用已选目录景点；不能代替景区官方开放日、预约余量或实时交通核验。高德位置及路线受服务可用性影响，未核实位置会明确提示。
 
-## 🗺 当前进度
-
-| 阶段 | 内容 | 状态 |
-| --- | --- | --- |
-| T0 | 项目初始化 | ✅ 已完成 |
-| T1 | 首页 + 全国地图探索 | ✅ 已完成（T1.4 已验收） |
-| T2 | 城市深度探索（地图 + 景点画廊） | ⏳ 待开发 |
-
-详细任务拆分与验收状态见 [TODO.md](./TODO.md)。
+历史文档保留开发过程，当前状态以 [收尾验收记录](docs/final-acceptance.md) 为准。数据和图片来源见 `docs/content-sources.md`、`docs/photo-credits.md` 和素材目录内署名记录。

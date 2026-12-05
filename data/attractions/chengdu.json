@@ -5,8 +5,8 @@
     "name": "成都大熊猫繁育研究基地",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以大熊猫保护与繁育为主题，适合对动物与自然教育感兴趣的旅行者。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把成都大熊猫繁育研究基地加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chengdu/chengdu-panda-base-main.jpg",
       "alt": "成都大熊猫繁育研究基地 景观照片",
@@ -18,8 +18,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.68,
+      "y": 0.16
     },
     "experiences": [],
     "photoTips": [],
@@ -39,8 +39,8 @@
     "name": "都江堰",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以古代水利工程为核心，在山水之间认识人与河流相处的方式。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把都江堰加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chengdu/chengdu-dujiangyan-main.jpg",
       "alt": "都江堰 景观照片",
@@ -52,8 +52,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.2,
+      "y": 0.26
     },
     "experiences": [],
     "photoTips": [],
@@ -73,8 +73,8 @@
     "name": "青城山",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "山林步道与道教文化相伴，适合放慢脚步感受山中环境。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把青城山加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chengdu/chengdu-qingchengshan-main.jpg",
       "alt": "青城山 景观照片",
@@ -86,8 +86,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.18,
+      "y": 0.51
     },
     "experiences": [],
     "photoTips": [],
@@ -107,8 +107,8 @@
     "name": "武侯祠",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以三国历史文化为线索，适合喜欢历史与传统建筑的旅行者。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把武侯祠加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chengdu/chengdu-wuhouci-main.jpg",
       "alt": "武侯祠 景观照片",
@@ -120,8 +120,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.49,
+      "y": 0.51
     },
     "experiences": [],
     "photoTips": [],
@@ -141,8 +141,8 @@
     "name": "锦里古街",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以传统街巷风貌为特色的休闲街区，可以步行感受成都市井氛围。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把锦里古街加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chengdu/chengdu-jinli-main.jpg",
       "alt": "锦里古街 景观照片",
@@ -154,8 +154,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.62,
+      "y": 0.69
     },
     "experiences": [],
     "photoTips": [],
@@ -175,8 +175,8 @@
     "name": "洛带古镇",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以古镇街巷与客家文化为线索的成都周边旅行候选地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把洛带古镇加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chengdu/chengdu-luodai-main.jpg",
       "alt": "洛带古镇 景观照片",
@@ -188,8 +188,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.82,
+      "y": 0.42
     },
     "experiences": [],
     "photoTips": [],
@@ -209,8 +209,8 @@
     "name": "安仁古镇",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "适合以古镇街区和人文参观为主题探索的成都周边目的地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把安仁古镇加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chengdu/chengdu-anren-main.jpg",
       "alt": "安仁古镇 景观照片",
@@ -222,8 +222,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.24,
+      "y": 0.8
     },
     "experiences": [],
     "photoTips": [],
@@ -243,8 +243,8 @@
     "name": "三圣花乡",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以乡村休闲与近郊慢行为方向的旅行候选地，具体体验点需出行前确认。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把三圣花乡加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chengdu/chengdu-sanshenghuaxiang-main.jpg",
       "alt": "三圣花乡 景观照片",
@@ -256,8 +256,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.82,
+      "y": 0.84
     },
     "experiences": [],
     "photoTips": [],

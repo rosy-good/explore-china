@@ -49,7 +49,7 @@ export const cities: City[] = citiesData.map((c) => ({
   theme: asEnum(c.theme, CITY_THEMES, 'CityTheme'),
 }))
 
-type RawAttraction = (typeof chengdu)[number]
+type RawAttraction = Omit<Attraction, 'category'> & { category: string }
 
 function narrowAttraction(a: RawAttraction): Attraction {
   return {

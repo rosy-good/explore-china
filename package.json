@@ -4,9 +4,13 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "dev": "node scripts/run-vite.mjs",
+    "build": "node scripts/clean-build.mjs && tsc -b && node scripts/run-vite.mjs build && node scripts/build-worker.mjs",
+    "preview": "vite preview",
+    "test": "node --test scripts/stage1.test.mjs scripts/mvp.test.mjs scripts/city-expansion.test.mjs scripts/photos.test.mjs scripts/amap.test.mjs scripts/itinerary.test.mjs scripts/ai-planner.test.mjs scripts/app-routing.test.mjs scripts/plan-export.test.mjs",
+    "test:worker": "node --test scripts/node-server.test.mjs",
+    "start": "node server/index.mjs",
+    "deploy:prepare": "node scripts/package-trae.mjs"
   },
   "dependencies": {
     "framer-motion": "^14.14.0",
@@ -23,5 +27,8 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2",
     "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=20.19.0"
   }
 }

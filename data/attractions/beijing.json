@@ -5,8 +5,8 @@
     "name": "故宫博物院",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "在紫禁城建筑群中认识宫廷建筑与历史文物的博物馆。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把故宫博物院加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/beijing/beijing-gugong-main.jpg",
       "alt": "故宫博物院 景观照片",
@@ -18,8 +18,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.68,
+      "y": 0.16
     },
     "experiences": [],
     "photoTips": [],
@@ -39,8 +39,8 @@
     "name": "慕田峪长城",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以长城建筑与山地风景为主题的北京周边游览地。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把慕田峪长城加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/beijing/beijing-mutianyu-main.jpg",
       "alt": "慕田峪长城 景观照片",
@@ -52,8 +52,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.2,
+      "y": 0.26
     },
     "experiences": [],
     "photoTips": [],
@@ -73,8 +73,8 @@
     "name": "颐和园",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以湖山与皇家园林空间为特色的文化景观。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把颐和园加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/beijing/beijing-yiheyuan-main.jpg",
       "alt": "颐和园 景观照片",
@@ -86,8 +86,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.18,
+      "y": 0.51
     },
     "experiences": [],
     "photoTips": [],
@@ -107,8 +107,8 @@
     "name": "天坛公园",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以明清祭天建筑群为核心的人文景观。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把天坛公园加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/beijing/beijing-tiantan-main.jpg",
       "alt": "天坛公园 景观照片",
@@ -120,8 +120,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.49,
+      "y": 0.51
     },
     "experiences": [],
     "photoTips": [],
@@ -141,8 +141,8 @@
     "name": "圆明园",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以历史遗址和园林空间为线索的人文参观点。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把圆明园加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/beijing/beijing-yuanmingyuan-main.jpg",
       "alt": "圆明园 景观照片",
@@ -154,8 +154,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.62,
+      "y": 0.69
     },
     "experiences": [],
     "photoTips": [],
@@ -175,8 +175,8 @@
     "name": "景山公园",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "可将公园漫步与古城观景结合的城市游览地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把景山公园加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/beijing/beijing-jingshan-main.jpg",
       "alt": "景山公园 景观照片",
@@ -188,8 +188,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.82,
+      "y": 0.42
     },
     "experiences": [],
     "photoTips": [],
@@ -209,8 +209,8 @@
     "name": "法海寺",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以寺院建筑与艺术欣赏为方向的文化参访候选地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把法海寺加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/beijing/beijing-fahaisi-main.jpg",
       "alt": "法海寺 景观照片",
@@ -222,8 +222,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.24,
+      "y": 0.8
     },
     "experiences": [],
     "photoTips": [],
@@ -243,8 +243,8 @@
     "name": "北京古观象台",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以古代天文观测文化为主题的人文参观点。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把北京古观象台加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/beijing/beijing-guanxiangtai-main.jpg",
       "alt": "北京古观象台 景观照片",
@@ -256,8 +256,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.82,
+      "y": 0.84
     },
     "experiences": [],
     "photoTips": [],

@@ -10,6 +10,10 @@ export interface ImageAsset {
   creator: string
   license: string
   localPath?: string
+  /** 来源核验、与本景点对应的实拍照片。 */
+  isAttractionPhoto?: boolean
+  objectPosition?: string
+  objectFit?: 'cover' | 'contain'
 }
 
 /** 城市艺术地图上的相对布局坐标，取值 0–1，仅用于视觉定位 */
@@ -54,4 +58,10 @@ export interface Attraction {
   photoTips: string[]
   nearbyFood: string[]
   practicalInfo: PracticalInfo
+  /** 景点介绍的资料来源；不代表票务、开放安排或摄影素材已核实 */
+  guide?: {
+    reviewedAt: string
+    sourceIds: string[]
+    planningNote: string
+  }
 }

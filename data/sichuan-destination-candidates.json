@@ -1,0 +1,100 @@
+{
+  "reviewedAt": "2026-12-03",
+  "notes": "供省域目的地扩展接入。都江堰是成都下辖县级市，复用现有景点ID，避免复制同一景点。新建乐山景点暂无配套实拍；若接入，应显示实拍待补，不能套用其他地点图片。",
+  "destinations": [
+    {
+      "id": "dujiangyan",
+      "provinceId": "sichuan",
+      "name": "都江堰",
+      "administrativeNote": "成都下辖县级市",
+      "intro": "在水利工程与青城山林之间安排旅行；两处核心景区分别售票，建议留出两天。",
+      "attractionIds": [
+        "chengdu-dujiangyan",
+        "chengdu-qingchengshan"
+      ],
+      "sources": [
+        {
+          "label": "都江堰旅游门户·官方票务",
+          "url": "https://www.djy517.com/online.html?channelCode=mpyd"
+        }
+      ]
+    },
+    {
+      "id": "leshan",
+      "provinceId": "sichuan",
+      "name": "乐山",
+      "intro": "从凌云山的大佛文化，到嘉定坊的江畔街巷，适合留出一整天慢游。",
+      "attractions": [
+        {
+          "id": "leshan-giant-buddha",
+          "cityId": "leshan",
+          "name": "乐山大佛",
+          "category": "classic",
+          "isFeatured": false,
+          "summary": "位于三江汇流处的摩崖造像与凌云山文化景观；游山和游船是不同的参观方式。",
+          "recommendation": "适合对历史遗产与江山景观感兴趣的旅行者，宜为游览和排队留出半天。",
+          "visitMinutes": 240,
+          "area": "乐山·凌云山",
+          "effort": "half-day",
+          "timeOfDay": "day",
+          "tags": [
+            "culture",
+            "nature"
+          ],
+          "practicalInfo": {
+            "address": "乐山市市中区乐山大佛景区；先确认预约门票对应入口",
+            "ticket": "游山、游船及夜游为不同项目；请以“大佛旅游”官方售票所选日期、票种和优待政策为准。",
+            "openingHours": "按冬夏季分别运营；栈道、游船受维护、水位和天气影响，出发前查看景区公告。",
+            "transport": "乐山站到景区仍需接驳；先确认北门、南门或游客中心，不将不同入口视作同一终点。",
+            "duration": "编辑建议：约4小时，不含成都往返交通",
+            "notice": "不要默认九曲栈道或夜游全年开放；购票前确认游山、游船项目范围。",
+            "verifiedAt": "2026-12-03"
+          },
+          "sources": [
+            {
+              "label": "乐山大佛管委会 · 政府信息公开",
+              "url": "https://www.leshan.gov.cn/lsswszf/bmxxgk/92337825/index.html"
+            },
+            {
+              "label": "乐山市政府 · 乐山大佛游客中心介绍",
+              "url": "https://www.leshan.gov.cn/lsswszf/zzzqzfyw/851692125921349.html"
+            }
+          ],
+          "bookingUrl": "https://www.leshan.gov.cn/lsswszf/bmxxgk/92337825/index.html"
+        },
+        {
+          "id": "leshan-jiadingfang",
+          "cityId": "leshan",
+          "name": "嘉定坊",
+          "category": "special",
+          "isFeatured": false,
+          "summary": "三江岸畔的文化休闲街区，可作为凌云山参观前后的慢行停留地。",
+          "recommendation": "适合喜欢街巷和江畔漫步的人，按实际体力安排一段散步。",
+          "visitMinutes": 90,
+          "area": "乐山·大佛北侧嘉定坊",
+          "effort": "short",
+          "timeOfDay": "any",
+          "tags": [
+            "walk",
+            "culture"
+          ],
+          "practicalInfo": {
+            "address": "乐山市乐山大佛景区嘉定坊片区",
+            "ticket": "街区、商业消费和活动项目分别管理；本次未核验最新统一票务说明，参与收费项目前确认价格。",
+            "openingHours": "建议白天或傍晚慢行；商家营业和演艺活动时间请查看景区当日公告。",
+            "transport": "先在高德选嘉定坊具体步行入口，若与大佛景区串联需确认景区出入口及交通接驳。",
+            "duration": "编辑建议：约1.5小时",
+            "notice": "街区与乐山大佛检票游山区域不等同，勿将街区入口当作游山检票口。",
+            "verifiedAt": "2026-12-03"
+          },
+          "sources": [
+            {
+              "label": "乐山大佛管委会 · 嘉定坊介绍",
+              "url": "https://www.leshan.gov.cn/lsswszf/bmdt/90053490/844858301411397.html"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

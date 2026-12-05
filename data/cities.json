@@ -5,7 +5,7 @@
     "provinceId": "beijing",
     "isFeatured": true,
     "theme": "beijing",
-    "intro": "待补充",
+    "intro": "从宫殿、园林与胡同读北京，在古建筑的秩序与街巷日常之间慢慢行走。",
     "coverImage": "/images/cities/beijing.jpg"
   },
   {
@@ -14,7 +14,7 @@
     "provinceId": "tianjin",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "沿海河看桥梁与街区，在老建筑之间步行，把城市风景与市井味道放进旅程。",
     "coverImage": "/images/cities/tianjin.jpg"
   },
   {
@@ -23,7 +23,7 @@
     "provinceId": "hebei",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "以石家庄为起点，在城市生活与周边人文景观之间寻找自己的旅行节奏。",
     "coverImage": "/images/cities/shijiazhuang.jpg"
   },
   {
@@ -32,7 +32,7 @@
     "provinceId": "shanxi",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "古建、石窟与城墙构成大同的人文底色，适合留出时间观察建筑与艺术细节。",
     "coverImage": "/images/cities/datong.jpg"
   },
   {
@@ -41,7 +41,7 @@
     "provinceId": "neimenggu",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "从呼和浩特的街巷出发，感受北方城市的人文气息，市区与周边出游适合分开规划。",
     "coverImage": "/images/cities/hohhot.jpg"
   },
   {
@@ -50,7 +50,7 @@
     "provinceId": "liaoning",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "沿大连的海岸与广场漫步，把看海、观景和城市散步穿插安排。",
     "coverImage": "/images/cities/dalian.jpg"
   },
   {
@@ -59,7 +59,7 @@
     "provinceId": "jilin",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "在长春寻找城市历史、街区空间与公园风景，按兴趣挑选参观点。",
     "coverImage": "/images/cities/changchun.jpg"
   },
   {
@@ -68,7 +68,7 @@
     "provinceId": "heilongjiang",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "哈尔滨的建筑与江畔风景各有看点，先确定出行季节，再安排户外停留。",
     "coverImage": "/images/cities/harbin.jpg"
   },
   {
@@ -77,7 +77,7 @@
     "provinceId": "shanghai",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "从黄浦江岸到街角小店，用步行串起上海的不同侧面，白天看建筑，入夜看江岸。",
     "coverImage": "/images/cities/shanghai.jpg"
   },
   {
@@ -86,7 +86,7 @@
     "provinceId": "jiangsu",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "在园林与水巷之间穿行，放慢脚步，看苏州的窗景、庭院与生活片段。",
     "coverImage": "/images/cities/suzhou.jpg"
   },
   {
@@ -95,7 +95,7 @@
     "provinceId": "zhejiang",
     "isFeatured": true,
     "theme": "hangzhou",
-    "intro": "待补充",
+    "intro": "从西湖水岸走向山林与湿地，把湖边漫步和人文参访穿插安排，留一段闲游时间。",
     "coverImage": "/images/cities/hangzhou.jpg"
   },
   {
@@ -104,7 +104,7 @@
     "provinceId": "anhui",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "从合肥的街区出发，把人文参观与公园散步结合，按每天的精力安排行程。",
     "coverImage": "/images/cities/hefei.jpg"
   },
   {
@@ -113,7 +113,7 @@
     "provinceId": "fujian",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "沿海慢行，也走进街巷感受厦门日常，把海边活动与人文参观错开安排。",
     "coverImage": "/images/cities/xiamen.jpg"
   },
   {
@@ -122,7 +122,7 @@
     "provinceId": "jiangxi",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "把注意力交给瓷器、工艺与街区空间，为喜欢的创作体验留出时间。",
     "coverImage": "/images/cities/jingdezhen.jpg"
   },
   {
@@ -131,7 +131,7 @@
     "provinceId": "shandong",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "沿青岛海岸与街区散步，寻找建筑、坡道与海景相遇的角度。",
     "coverImage": "/images/cities/qingdao.jpg"
   },
   {
@@ -140,7 +140,7 @@
     "provinceId": "henan",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "以石窟、博物馆与历史街区为线索探索洛阳，把不同主题分日安排。",
     "coverImage": "/images/cities/luoyang.jpg"
   },
   {
@@ -149,7 +149,7 @@
     "provinceId": "hubei",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "江岸、桥梁与街巷组成武汉的旅行日常，留足跨江移动的时间，再去江边散步。",
     "coverImage": "/images/cities/wuhan.jpg"
   },
   {
@@ -158,7 +158,7 @@
     "provinceId": "hunan",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "把旅程交给山峰与山间步道，为体力、天气和交通衔接预留空间。",
     "coverImage": "/images/cities/zhangjiajie.jpg"
   },
   {
@@ -167,7 +167,7 @@
     "provinceId": "guangdong",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "在广州街巷中感受城市生活，把人文参观与饮食体验穿插安排。",
     "coverImage": "/images/cities/guangzhou.jpg"
   },
   {
@@ -176,7 +176,7 @@
     "provinceId": "guangxi",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "桂林的旅行线索在山与水之间展开，城市游览与周边出行适合分日安排。",
     "coverImage": "/images/cities/guilin.jpg"
   },
   {
@@ -185,7 +185,7 @@
     "provinceId": "hainan",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "从海口街区走到海边，把城市生活与海岸风景放进轻松的旅程。",
     "coverImage": "/images/cities/haikou.jpg"
   },
   {
@@ -194,7 +194,7 @@
     "provinceId": "chongqing",
     "isFeatured": true,
     "theme": "chongqing",
-    "intro": "待补充",
+    "intro": "沿山城街巷上下行走，看江岸、吊脚楼与城市灯火，市区与武隆等远郊景点宜分日安排。",
     "coverImage": "/images/cities/chongqing.jpg"
   },
   {
@@ -203,8 +203,8 @@
     "provinceId": "sichuan",
     "isFeatured": true,
     "theme": "chengdu",
-    "intro": "待补充",
-    "coverImage": "/images/cities/chengdu.jpg"
+    "intro": "把熊猫、人文古迹与街巷慢生活放进成都旅程，都江堰的水利景观与青城山的山林体验可分别作为一日主题。",
+    "coverImage": "/images/chengdu/city-hero.jpg"
   },
   {
     "id": "guiyang",
@@ -212,7 +212,7 @@
     "provinceId": "guizhou",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "从贵阳街区与城市景观开始认识贵州，将市区漫步与周边游览分开安排。",
     "coverImage": "/images/cities/guiyang.jpg"
   },
   {
@@ -221,7 +221,7 @@
     "provinceId": "yunnan",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "让古城漫步与山水风景交替出现，留出空白时间，按天气选择每天的行程。",
     "coverImage": "/images/cities/dali.jpg"
   },
   {
@@ -230,7 +230,7 @@
     "provinceId": "xizang",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "以尊重当地文化的方式认识拉萨，高海拔出行需提前了解自身适应情况，行程宜从容安排。",
     "coverImage": "/images/cities/lhasa.jpg"
   },
   {
@@ -239,7 +239,7 @@
     "provinceId": "shaanxi",
     "isFeatured": true,
     "theme": "xian",
-    "intro": "待补充",
+    "intro": "以城墙、博物馆与古建为线索读西安，秦始皇帝陵博物院可独立安排，市区文化参观适合慢慢串联。",
     "coverImage": "/images/cities/xian.jpg"
   },
   {
@@ -248,7 +248,7 @@
     "provinceId": "gansu",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "沿黄河岸线认识兰州，从桥梁、公园与街区寻找城市风景。",
     "coverImage": "/images/cities/lanzhou.jpg"
   },
   {
@@ -257,7 +257,7 @@
     "provinceId": "qinghai",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "从西宁的人文景观与街巷开始认识青海，周边长距离出行需另留交通时间。",
     "coverImage": "/images/cities/xining.jpg"
   },
   {
@@ -266,7 +266,7 @@
     "provinceId": "ningxia",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "把银川市区参观与周边历史景观分日安排，为户外活动留出天气余量。",
     "coverImage": "/images/cities/yinchuan.jpg"
   },
   {
@@ -275,7 +275,7 @@
     "provinceId": "xinjiang",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "从乌鲁木齐街区与人文景观开始探索新疆，将市区游览和周边长距离出行分开规划。",
     "coverImage": "/images/cities/urumqi.jpg"
   },
   {
@@ -284,7 +284,7 @@
     "provinceId": "taiwan",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "把台北的博物馆、街区与城市风景穿插安排，用慢行感受日常。",
     "coverImage": "/images/cities/taipei.jpg"
   },
   {
@@ -293,7 +293,7 @@
     "provinceId": "hong-kong",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "在香港的山海与街区之间切换视角，将沿海观景与人文参观按区域逐日安排。",
     "coverImage": "/images/cities/hong-kong.jpg"
   },
   {
@@ -302,7 +302,7 @@
     "provinceId": "macao",
     "isFeatured": false,
     "theme": "default",
-    "intro": "待补充",
+    "intro": "在澳门街巷与广场之间步行，感受不同建筑与城市生活的交织。",
     "coverImage": "/images/cities/macao.jpg"
   }
 ]

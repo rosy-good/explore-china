@@ -3,13 +3,8 @@ import { AnimatePresence, motion } from 'framer-motion'
 import chinaGeoUrl from '@/assets/maps/china-provinces.geojson?url'
 import { buildChinaMap, type MapData, type GeoData } from '@/lib/geo'
 
-export interface MapViewState {
-  scale: number
-  translateX: number
-  translateY: number
-}
-
-export const DEFAULT_VIEW: MapViewState = { scale: 1, translateX: 0, translateY: 0 }
+import { DEFAULT_VIEW, type MapViewState } from '@/lib/explore-state'
+export { DEFAULT_VIEW, type MapViewState } from '@/lib/explore-state'
 
 const MIN_SCALE = 1
 const MAX_SCALE = 3
@@ -20,6 +15,7 @@ const DRAG_THRESHOLD = 5
 interface ChinaMapProps {
   selectedAdcode: string | null
   onSelect: (adcode: string) => void
+  onBackgroundClick: () => void
   view: MapViewState
   onViewChange: (view: MapViewState) => void
 }
@@ -42,7 +38,7 @@ function clampTranslate(scale: number, tx: number, ty: number): { translateX: nu
   }
 }
 
-export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: ChinaMapProps) {
+export function ChinaMap({ selectedAdcode, onSelect, onBackgroundClick, view, onViewChange }: ChinaMapProps) {
   const [data, setData] = useState<MapData | null>(null)
   const [error, setError] = useState(false)
   const [hovered, setHovered] = useState<{ adcode: string; name: string; x: number; y: number } | null>(null)
@@ -61,7 +57,7 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
   useEffect(() => {
     let cancelled = false
     fetch(chinaGeoUrl)
-      .then((r) => r.json())
+      .then((r) => { if (!r.ok) throw new Error('地图加载失败'); return r.json() })
       .then((geo: GeoData) => {
         if (!cancelled) setData(buildChinaMap(geo))
       })
@@ -105,17 +101,19 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
 
   const onPointerDown = (e: React.PointerEvent<SVGSVGElement>) => {
     if (e.pointerType === 'mouse' && e.button !== 0) return
+    setHovered(null)
     pointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY })
 
     if (pointersRef.current.size === 1) {
       gestureRef.current = { type: 'drag', startView: viewRef.current, startX: e.clientX, startY: e.clientY }
       movedRef.current = false
     } else if (pointersRef.current.size === 2) {
+      movedRef.current = true
       const [p1, p2] = [...pointersRef.current.values()]
       gestureRef.current = {
         type: 'pinch',
         startView: viewRef.current,
-        startDistance: Math.hypot(p1.x - p2.x, p1.y - p2.y),
+        startDistance: Math.max(1, Math.hypot(p1.x - p2.x, p1.y - p2.y)),
         startMidX: (p1.x + p2.x) / 2,
         startMidY: (p1.y + p2.y) / 2,
       }
@@ -128,6 +126,7 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
       if (!pointersRef.current.has(e.pointerId)) return
       pointersRef.current.set(e.pointerId, { x: e.clientX, y: e.clientY })
 
+      setHovered(null)
       const g = gestureRef.current
       const svg = svgRef.current
       if (!svg) return
@@ -160,6 +159,7 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
 
     const handleUp = (e: PointerEvent) => {
       if (!pointersRef.current.has(e.pointerId)) return
+      if (e.type === 'pointercancel') movedRef.current = true
       pointersRef.current.delete(e.pointerId)
       if (pointersRef.current.size === 1) {
         const p = [...pointersRef.current.values()][0]
@@ -220,10 +220,10 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
   const scaleLabel = `${view.scale.toFixed(1)}×`
   const tipLeft = hovered ? Math.min(Math.max(hovered.x, 72), window.innerWidth - 72) : 0
   const iconBtn =
-    'flex h-11 w-11 items-center justify-center rounded-lg text-foreground/85 transition-colors hover:bg-surface-2 hover:text-foreground active:scale-95 md:h-10 md:w-10'
+    'flex h-11 w-11 items-center justify-center rounded-lg text-foreground/85 transition-colors hover:bg-surface-2 hover:text-foreground active:scale-95'
 
   return (
-    <div ref={containerRef} className="relative w-full select-none">
+    <div ref={containerRef} data-map className="relative w-full select-none" onPointerLeave={() => setHovered(null)}>
       <style>{`
         .china-map .province-path {
           fill: url(#land-grad);
@@ -278,10 +278,13 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
         ref={svgRef}
         viewBox="0 0 960 680"
         className={`china-map block h-auto w-full${selectedAdcode ? ' has-selection' : ''}`}
-        style={{ touchAction: view.scale > 1 ? 'none' : 'pan-y' }}
+        style={{ touchAction: 'none' }}
         role="group"
         aria-label="中国省级行政区地图"
         onPointerDown={onPointerDown}
+        onClick={e => {
+          if (!(e.target as Element).closest('.province-group') && !movedRef.current) onBackgroundClick()
+        }}
       >
         <defs>
           <linearGradient id="land-grad" x1="0" y1="0" x2="0" y2="1">
@@ -303,6 +306,7 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
                 className={`province-group${isSelected ? ' selected' : ''}${hovered?.adcode === p.adcode ? ' hovered' : ''}`}
                 role="button"
                 tabIndex={0}
+                aria-pressed={isSelected}
                 aria-label={p.name}
                 onClick={() => handleProvinceClick(p.adcode)}
                 {...hoverHandlers(p.adcode, p.name)}
@@ -332,6 +336,7 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
                   className={`province-group${isSelected ? ' selected' : ''}${hovered?.adcode === p.adcode ? ' hovered' : ''}`}
                   role="button"
                   tabIndex={0}
+                  aria-pressed={isSelected}
                   aria-label={`${p.name}（南海诸岛）`}
                   onClick={() => handleProvinceClick(p.adcode)}
                   {...hoverHandlers(p.adcode, p.name)}
@@ -359,7 +364,7 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
       </svg>
 
       {/* 地图控制工具栏 */}
-      <div className="absolute right-3 top-3 z-10 flex flex-col items-center gap-1 rounded-xl border border-border/70 bg-surface/85 p-1.5 shadow-lg shadow-black/30 backdrop-blur">
+      <div className="relative z-10 ml-auto mt-3 flex w-fit flex-row items-center gap-1 rounded-xl border border-border/70 bg-surface/85 p-1.5 shadow-lg shadow-black/30 backdrop-blur">
         <button type="button" onClick={() => zoomBy(1.5)} aria-label="放大" className={iconBtn}>
           <svg viewBox="0 0 24 24" className="h-5 w-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
             <path d="M12 5v14M5 12h14" />
@@ -381,7 +386,7 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
       </div>
 
       {/* 操作提示 */}
-      <div className="pointer-events-none absolute bottom-3 left-1/2 z-10 -translate-x-1/2">
+      <div className="pointer-events-none mt-3 flex justify-center">
         <p className="hidden whitespace-nowrap rounded-full border border-border/60 bg-surface/70 px-3.5 py-1.5 text-xs text-muted backdrop-blur md:block">
           滚轮缩放 · 拖动地图 · 点击省份探索
         </p>
@@ -396,7 +401,7 @@ export function ChinaMap({ selectedAdcode, onSelect, view, onViewChange }: China
           <motion.div
             key="map-tooltip"
             className="pointer-events-none fixed z-50"
-            style={{ left: tipLeft, top: hovered.y }}
+            style={{ left: tipLeft, top: Math.max(hovered.y, 64) }}
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}

@@ -5,8 +5,8 @@
     "name": "西湖",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "湖泊、堤岸与山水园林相互映衬的杭州代表景观。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把西湖加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/hangzhou/hangzhou-xihu-main.jpg",
       "alt": "西湖 景观照片",
@@ -18,8 +18,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.68,
+      "y": 0.16
     },
     "experiences": [],
     "photoTips": [],
@@ -39,8 +39,8 @@
     "name": "灵隐寺",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "山林环境中的寺院文化参访地，适合人文参访与山林慢行。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把灵隐寺加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/hangzhou/hangzhou-lingyinsi-main.jpg",
       "alt": "灵隐寺 景观照片",
@@ -52,8 +52,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.2,
+      "y": 0.26
     },
     "experiences": [],
     "photoTips": [],
@@ -73,8 +73,8 @@
     "name": "西溪国家湿地公园",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以湿地景观与水岸环境为特色的杭州游览地。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把西溪国家湿地公园加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/hangzhou/hangzhou-xixi-main.jpg",
       "alt": "西溪国家湿地公园 景观照片",
@@ -86,8 +86,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.18,
+      "y": 0.51
     },
     "experiences": [],
     "photoTips": [],
@@ -107,8 +107,8 @@
     "name": "雷峰塔",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "西湖周边以塔景与湖景为线索的游览候选地。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把雷峰塔加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/hangzhou/hangzhou-leifengta-main.jpg",
       "alt": "雷峰塔 景观照片",
@@ -120,8 +120,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.49,
+      "y": 0.51
     },
     "experiences": [],
     "photoTips": [],
@@ -141,8 +141,8 @@
     "name": "龙井村",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以茶乡环境为线索的杭州周边慢行候选地。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把龙井村加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/hangzhou/hangzhou-longjingcun-main.jpg",
       "alt": "龙井村 景观照片",
@@ -154,8 +154,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.62,
+      "y": 0.69
     },
     "experiences": [],
     "photoTips": [],
@@ -175,8 +175,8 @@
     "name": "云栖竹径",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以竹林与山间步道为特色的慢行候选地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把云栖竹径加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/hangzhou/hangzhou-yunqi-main.jpg",
       "alt": "云栖竹径 景观照片",
@@ -188,8 +188,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.82,
+      "y": 0.42
     },
     "experiences": [],
     "photoTips": [],
@@ -209,8 +209,8 @@
     "name": "法喜寺",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以寺院建筑与山林环境为线索的参访地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把法喜寺加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/hangzhou/hangzhou-faxisi-main.jpg",
       "alt": "法喜寺 景观照片",
@@ -222,8 +222,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.24,
+      "y": 0.8
     },
     "experiences": [],
     "photoTips": [],
@@ -243,8 +243,8 @@
     "name": "郭庄",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以园林空间与西湖风景为线索的人文游览地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把郭庄加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/hangzhou/hangzhou-guozhuang-main.jpg",
       "alt": "郭庄 景观照片",
@@ -256,8 +256,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.82,
+      "y": 0.84
     },
     "experiences": [],
     "photoTips": [],

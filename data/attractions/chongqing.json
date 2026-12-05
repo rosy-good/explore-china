@@ -5,8 +5,8 @@
     "name": "洪崖洞",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以吊脚楼建筑形式和山城民俗风貌为特色的滨江景观区。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把洪崖洞加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chongqing/chongqing-hongyadong-main.jpg",
       "alt": "洪崖洞 景观照片",
@@ -18,8 +18,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.68,
+      "y": 0.16
     },
     "experiences": [],
     "photoTips": [],
@@ -39,8 +39,8 @@
     "name": "解放碑",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "重庆中心城区的城市地标和街区漫步起点。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把解放碑加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chongqing/chongqing-jiefangbei-main.jpg",
       "alt": "解放碑 景观照片",
@@ -52,8 +52,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.2,
+      "y": 0.26
     },
     "experiences": [],
     "photoTips": [],
@@ -73,8 +73,8 @@
     "name": "磁器口古镇",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以传统街巷和山城生活氛围为特色的古镇游览地。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把磁器口古镇加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chongqing/chongqing-ciqikou-main.jpg",
       "alt": "磁器口古镇 景观照片",
@@ -86,8 +86,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.18,
+      "y": 0.51
     },
     "experiences": [],
     "photoTips": [],
@@ -107,8 +107,8 @@
     "name": "长江索道",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以跨江体验认识重庆城市与江岸关系的旅行候选项目。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把长江索道加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chongqing/chongqing-changjiang-suodao-main.jpg",
       "alt": "长江索道 景观照片",
@@ -120,8 +120,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.49,
+      "y": 0.51
     },
     "experiences": [],
     "photoTips": [],
@@ -141,8 +141,8 @@
     "name": "武隆喀斯特",
     "category": "classic",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以喀斯特山地景观为主题，宜与重庆市区分日安排。",
+    "recommendation": "如果你对城市代表景观与文化感兴趣，可以把武隆喀斯特加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chongqing/chongqing-wulong-main.jpg",
       "alt": "武隆喀斯特 景观照片",
@@ -154,8 +154,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.62,
+      "y": 0.69
     },
     "experiences": [],
     "photoTips": [],
@@ -175,8 +175,8 @@
     "name": "鹅岭公园",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "山城中的公园游览候选地，适合城市散步与观景。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把鹅岭公园加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chongqing/chongqing-eling-park-main.jpg",
       "alt": "鹅岭公园 景观照片",
@@ -188,8 +188,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.82,
+      "y": 0.42
     },
     "experiences": [],
     "photoTips": [],
@@ -209,8 +209,8 @@
     "name": "山城巷",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以山城街巷和坡道步行空间为线索的城市探索地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把山城巷加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chongqing/chongqing-shanchengxiang-main.jpg",
       "alt": "山城巷 景观照片",
@@ -222,8 +222,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.24,
+      "y": 0.8
     },
     "experiences": [],
     "photoTips": [],
@@ -243,8 +243,8 @@
     "name": "黄桷坪涂鸦街",
     "category": "special",
     "isFeatured": true,
-    "summary": "待补充",
-    "recommendation": "待补充",
+    "summary": "以涂鸦街景与艺术氛围为主题的城市漫步候选地。",
+    "recommendation": "如果你对街区慢行与特色体验感兴趣，可以把黄桷坪涂鸦街加入备选，再按当天的时间与体力取舍。",
     "heroImage": {
       "src": "/images/chongqing/chongqing-huangjueping-main.jpg",
       "alt": "黄桷坪涂鸦街 景观照片",
@@ -256,8 +256,8 @@
     "gallery": [],
     "coordinates": null,
     "mapPosition": {
-      "x": 0.5,
-      "y": 0.5
+      "x": 0.82,
+      "y": 0.84
     },
     "experiences": [],
     "photoTips": [],

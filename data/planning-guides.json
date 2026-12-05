@@ -1,0 +1,671 @@
+{
+  "reviewedAt": "2026-12-03",
+  "notes": "核验日期指资料查阅日期。数值仅在取得官方依据时填写；标有历史参考或未确认的字段不代表实时政策。建议时长、区域、标签和强度为编辑规划建议，交通耗时由地图另查。",
+  "entries": [
+    {
+      "attractionId": "chengdu-panda-base",
+      "practicalInfo": {
+        "address": "成都市成华区熊猫大道1375号",
+        "ticket": "成人55元；符合条件的本科及以下学生27元。普通游客须实名分时预约，优惠资格见官方票务。",
+        "openingHours": "11月至次年2月：上午入园8:00–12:00，下午12:00–16:30，17:30开始清园；3–10月另行调整。",
+        "transport": "园区有南门、西门；预约后先确认对应入口，再用高德规划地铁、公交与接驳。",
+        "duration": "编辑建议：约4小时",
+        "notice": "建议预留排队和园内步行时间；不得投喂、使用闪光灯或敲击玻璃。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 240,
+      "area": "成都东北·熊猫基地",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "nature"
+      ],
+      "sources": [
+        {
+          "label": "熊猫基地 · 官方票务与时段",
+          "url": "https://www.panda.org.cn/cn/service/ticket/"
+        }
+      ],
+      "bookingUrl": "https://www.panda.org.cn/cn/service/ticket/"
+    },
+    {
+      "attractionId": "chengdu-dujiangyan",
+      "practicalInfo": {
+        "address": "成都市都江堰市都江堰景区",
+        "ticket": "官方票务列成人80元、学生40元；不含观光车、扶梯和讲解等项目，资格以购票页面为准。",
+        "openingHours": "按官方分时预约页面选择入园时段；停检及临时开放调整以当天景区公告为准。",
+        "transport": "属于成都西北方向远郊目的地；先查城际列车与当地接驳，再确定景区入口。",
+        "duration": "编辑建议：约4小时",
+        "notice": "与青城山分别售票；若一天兼顾两处，需压缩游览并核对返程班次，建议分日安排。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 240,
+      "area": "都江堰·水利景区",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture",
+        "nature"
+      ],
+      "sources": [
+        {
+          "label": "都江堰旅游门户 · 景区票务",
+          "url": "https://www.djy517.com/online.html?channelCode=mpyd"
+        }
+      ],
+      "bookingUrl": "https://www.djy517.com/online.html?channelCode=mpyd"
+    },
+    {
+      "attractionId": "chengdu-qingchengshan",
+      "practicalInfo": {
+        "address": "成都市都江堰市青城山前山景区",
+        "ticket": "官方前山票务列成人80元、学生40元；索道、渡船、观光车等另计。前后山并非同一票。",
+        "openingHours": "以青城山都江堰官方预约页所选日期的入园时段及天气公告为准。",
+        "transport": "先确认目的地为青城前山；可查询青城山站及后续公交、接驳，山区末班时间另查。",
+        "duration": "编辑建议：约6小时",
+        "notice": "本页照片为青城后山五龙沟；这份行程按青城前山估时。前山与后山入口、门票和交通不同，出行前请确认所选景区。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 360,
+      "area": "都江堰·青城前山",
+      "effort": "full-day",
+      "timeOfDay": "day",
+      "tags": [
+        "nature",
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "都江堰旅游门户 · 景区票务",
+          "url": "https://www.djy517.com/online.html?channelCode=mpyd"
+        }
+      ],
+      "bookingUrl": "https://www.djy517.com/online.html?channelCode=mpyd"
+    },
+    {
+      "attractionId": "chengdu-wuhouci",
+      "practicalInfo": {
+        "address": "成都市武侯区武侯祠大街231号",
+        "ticket": "全价50元、符合条件的学生半价25元；免费及其他优待政策见官方票务。",
+        "openingHours": "常规9:00–18:00，17:00停止入馆；夏季延时及文化活动另行公告。",
+        "transport": "官方指引：地铁10号线武侯祠（锦里）站A2口，或3/5号线高升桥站后步行。",
+        "duration": "编辑建议：约2.5小时",
+        "notice": "可与紧邻的锦里步行串联；实名预约购票，携带预约使用的有效证件。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 150,
+      "area": "成都·武侯祠锦里",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "成都武侯祠博物馆 · 票务信息",
+          "url": "https://www.wuhouci.net.cn/pwxx"
+        },
+        {
+          "label": "成都武侯祠博物馆 · 交通指引",
+          "url": "https://www.wuhouci.net.cn/jtzy"
+        }
+      ],
+      "bookingUrl": "https://www.wuhouci.net.cn/pwxx"
+    },
+    {
+      "attractionId": "chengdu-jinli",
+      "practicalInfo": {
+        "address": "成都市武侯区武侯祠大街231号附1号",
+        "ticket": "通常免费入街；庙会等重大活动可能另有管理与票务安排。",
+        "openingHours": "官方建议游览时段8:00–22:30；冬季亮灯通常18:00、夏季19:00，天气原因可能调整。",
+        "transport": "与武侯祠一墙之隔，适合在武侯祠参观后步行前往；返回交通按当天地图查询。",
+        "duration": "编辑建议：约1.5小时",
+        "notice": "商家与街区开放时间不同；夜间较拥挤，活动期间先查看锦里官方公告。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 90,
+      "area": "成都·武侯祠锦里",
+      "effort": "short",
+      "timeOfDay": "evening",
+      "tags": [
+        "walk",
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "成都锦里 · 官方参观信息",
+          "url": "https://www.cdjinli.com/"
+        }
+      ],
+      "bookingUrl": "https://www.cdjinli.com/"
+    },
+    {
+      "attractionId": "chengdu-luodai",
+      "practicalInfo": {
+        "address": "成都市龙泉驿区洛带古镇",
+        "ticket": "街区、会馆、展览及体验项目的收费范围可能不同；本次未获得可确认的最新统一票务说明，请到官方公众号或游客中心核对。",
+        "openingHours": "建议白天游览；会馆和展览各有开放安排，请以当日游客中心公告为准。",
+        "transport": "在高德选择“洛带古镇”具体入口查询公共交通；与市中心景点间需留出往返时间。",
+        "duration": "编辑建议：约3小时",
+        "notice": "适合安排半天客家街巷漫步；不要把售票体验项目当作古镇统一门票。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 180,
+      "area": "成都东郊·洛带",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "高德地图 · 洛带古镇地点入口",
+          "url": "https://ditu.amap.com/place/B001C8P5T0"
+        }
+      ]
+    },
+    {
+      "attractionId": "chengdu-anren",
+      "practicalInfo": {
+        "address": "成都市大邑县安仁镇，游客中心位于迎宾路",
+        "ticket": "古镇街巷与刘氏庄园、建川博物馆、公馆演艺等独立项目分别管理；选定具体场馆后核对官方票价。",
+        "openingHours": "各博物馆、公馆及演艺有独立时刻，不适用一个统一开放时间；出发前查看景区公告。",
+        "transport": "官方曾开通成都往返安仁专线；班次和上下车点需在当天购票页核对，避免沿用旧时刻表。",
+        "duration": "编辑建议：约5小时",
+        "notice": "建议独立安排一天；先选1–2个馆，预留回成都交通时间，不宜与洛带等另一方向远郊混排。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 300,
+      "area": "成都西郊·安仁",
+      "effort": "full-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "安仁古镇景区 · 官方信息",
+          "url": "https://new.china-anren.com/"
+        },
+        {
+          "label": "安仁古镇景区 · 交通专线说明（2023）",
+          "url": "https://www.china-anren.com/show-26-541-1.html"
+        }
+      ],
+      "bookingUrl": "https://new.china-anren.com/"
+    },
+    {
+      "attractionId": "chengdu-sanshenghuaxiang",
+      "practicalInfo": {
+        "address": "成都市锦江区三圣花乡片区；花乡农居为其中一处入口",
+        "ticket": "片区内农家乐、展馆及体验分别经营；未核验统一收费政策，消费前确认价格和项目范围。",
+        "openingHours": "以白天户外慢游为主；商家、展馆和季节活动各有营业安排。",
+        "transport": "片区较大，先选花乡农居等具体目的地，再用高德查入口与交通，避免只导航片区中心。",
+        "duration": "编辑建议：约3小时",
+        "notice": "花期与田园景观随季节变化；建议只选一处片区慢游，不把所有主题村落塞进半天。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 180,
+      "area": "成都东南·三圣花乡",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "nature",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "高德地图 · 三圣花乡花乡农居入口",
+          "url": "https://ditu.amap.com/place/B001C08YVZ"
+        }
+      ]
+    },
+    {
+      "attractionId": "hangzhou-xihu",
+      "practicalInfo": {
+        "address": "杭州市西湖风景名胜区；可从湖滨或苏堤等具体入口开始",
+        "ticket": "公共湖滨步道与游船、湖中岛屿、寺院和围合园林的票务范围不同；付费项目请分别查看官方售票。",
+        "openingHours": "公共步道适合分段慢行；游船、园林及夜间活动各自实行开放时刻，出行前确认。",
+        "transport": "先选湖滨、苏堤等一段作为起点，按高德建议查询地铁及步行路线；环湖全程不按短程散步估算。",
+        "duration": "编辑建议：约4小时",
+        "notice": "本次行程按局部湖岸慢行估时，非徒步绕湖一周；乘船要另留候船与末班时间。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 240,
+      "area": "杭州·西湖湖滨",
+      "effort": "half-day",
+      "timeOfDay": "any",
+      "tags": [
+        "nature",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "西湖管委会 · 景区导览与公告",
+          "url": "https://westlake.hangzhou.gov.cn/"
+        },
+        {
+          "label": "杭州市文旅局 · 官方杭州导览（历史参考）",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "bookingUrl": "https://westlake.hangzhou.gov.cn/"
+    },
+    {
+      "attractionId": "hangzhou-lingyinsi",
+      "practicalInfo": {
+        "address": "杭州市灵隐路法云弄1号",
+        "ticket": "灵隐飞来峰景区（含灵隐寺等）自2025-12-01免票，须通过“杭州灵隐飞来峰”小程序实名分时预约。",
+        "openingHours": "景区7:30–17:30，17:00停止入园；寺院内部开放及临时调整另见公告。",
+        "transport": "优先采用地铁加公交接驳；景区有交通管制，不建议仅按自驾直达估算时间。",
+        "duration": "编辑建议：约3小时",
+        "notice": "通常须至少提前1天预约，可约未来7日；以成功订单为准，携带本人有效证件，尊重宗教场所规定。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 180,
+      "area": "杭州·灵隐天竺",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture",
+        "nature"
+      ],
+      "sources": [
+        {
+          "label": "灵隐寺 · 官方实名预约须知",
+          "url": "https://www.lingyinsi.org/detail_57_19455.html"
+        }
+      ],
+      "bookingUrl": "https://www.lingyinsi.org/detail_57_19455.html"
+    },
+    {
+      "attractionId": "hangzhou-xixi",
+      "practicalInfo": {
+        "address": "杭州市西部西溪国家湿地公园；先确认周家村、龙舌嘴等入园口",
+        "ticket": "官方历史导览参考：景区门票80元，船票另购；现行票种、优惠及免费区域请在官方售票确认。",
+        "openingHours": "官方历史导览冬季参考8:00–17:30；最新开闭园和船班安排以西溪湿地公告为准。",
+        "transport": "选定游览区域及入口后再查询地铁、公交；不同入口之间转移需额外时间。",
+        "duration": "编辑建议：约4小时",
+        "notice": "步行路线与乘船路线不同；不要在临近末班船时才入园，湿地游览建议保留半天。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 240,
+      "area": "杭州·城西西溪",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "nature",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "杭州市文旅局 · 官方杭州导览（历史参考）",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        },
+        {
+          "label": "西溪国家湿地公园 · 官方信息入口",
+          "url": "https://xixiwetland.com.cn/"
+        }
+      ],
+      "bookingUrl": "https://xixiwetland.com.cn/"
+    },
+    {
+      "attractionId": "hangzhou-leifengta",
+      "practicalInfo": {
+        "address": "杭州市西湖南岸夕照山雷峰塔景区",
+        "ticket": "登塔景区为独立票务项目；本次未读取到可核验的最新官方价目，请通过景区官方售票确认。",
+        "openingHours": "营业时间随季节调整；冬季不应默认夜间可登塔，出发前查看景区当日公告。",
+        "transport": "可与西湖南岸局部步道串联；在高德选择雷峰塔景区入口查询公交与步行。",
+        "duration": "编辑建议：约1.5小时",
+        "notice": "远眺“雷峰夕照”与进入登塔景区是两种体验；需要登塔时先核对停检时间。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 90,
+      "area": "杭州·西湖南岸",
+      "effort": "short",
+      "timeOfDay": "day",
+      "tags": [
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "雷峰塔景区 · 官方信息入口",
+          "url": "https://jing.leifengta.com/"
+        },
+        {
+          "label": "杭州市文旅局 · 官方杭州导览（历史参考）",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "bookingUrl": "https://jing.leifengta.com/"
+    },
+    {
+      "attractionId": "hangzhou-longjingcun",
+      "practicalInfo": {
+        "address": "杭州市西湖风景名胜区龙井村",
+        "ticket": "村落、茶园与商家体验不实行同一套票务；喝茶、采茶或讲解前先确认经营方价格及开放范围。",
+        "openingHours": "建议白天访问；茶园劳作、商家和体验项目按季节与各自营业安排。",
+        "transport": "先在高德选择龙井村村口等具体到达点；山间道路和公交等候需额外预留。",
+        "duration": "编辑建议：约2.5小时",
+        "notice": "尊重茶园生产秩序，不擅入未开放茶地；春茶与采茶体验有季节性，勿默认全年可参与。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 150,
+      "area": "杭州·龙井茶乡",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "nature",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "西湖管委会 · 景区导览与公告",
+          "url": "https://westlake.hangzhou.gov.cn/"
+        }
+      ]
+    },
+    {
+      "attractionId": "hangzhou-yunqi",
+      "practicalInfo": {
+        "address": "杭州市西湖风景名胜区云栖竹径",
+        "ticket": "景区票种与公园卡使用范围请通过“掌上西湖西溪”或景区售票处确认，本次未核验最新官方价格。",
+        "openingHours": "安排白天竹林步道游览；入园及清场时间请以管理处当日公告为准。",
+        "transport": "先选云栖竹径入口查询公交；若继续登山，应另行核对步道状况和返程交通。",
+        "duration": "编辑建议：约2.5小时",
+        "notice": "本次仅按竹径休闲段估时，不含五云山长线徒步；雨天石路可能湿滑。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 150,
+      "area": "杭州·云栖竹径",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "nature",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "西湖管委会 · 景区导览与公告",
+          "url": "https://westlake.hangzhou.gov.cn/"
+        }
+      ]
+    },
+    {
+      "attractionId": "hangzhou-faxisi",
+      "practicalInfo": {
+        "address": "杭州市西湖风景名胜区上天竺法喜讲寺",
+        "ticket": "寺院2021年官方指引列门票10元；当前票价、优待和购票渠道请再向寺院确认。",
+        "openingHours": "历史官方指引列6:30–18:45；本次未确认现行时刻，请白天参访并查看最新公告。",
+        "transport": "在高德选择“上天竺法喜讲寺”查询公交和步行；勿把灵隐景区入口当作寺院入口。",
+        "duration": "编辑建议：约1.5小时",
+        "notice": "法喜寺不在灵隐飞来峰免票范围；尊重寺院规定，殿内是否可摄影须现场确认。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 90,
+      "area": "杭州·灵隐天竺",
+      "effort": "short",
+      "timeOfDay": "day",
+      "tags": [
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "法喜讲寺 · 官方门票指引（2021）",
+          "url": "https://m.faxijiangsi.com/nd.jsp?id=5"
+        }
+      ],
+      "bookingUrl": "https://m.faxijiangsi.com/nd.jsp?id=5"
+    },
+    {
+      "attractionId": "hangzhou-guozhuang",
+      "practicalInfo": {
+        "address": "杭州市杨公堤28号",
+        "ticket": "杭州市文旅局历史导览参考门票10元；最新票种、公园卡和活动政策以官方售票为准。",
+        "openingHours": "历史官方导览参考8:00–17:00；停检及活动调整以当日公示为准。",
+        "transport": "可与杨公堤、曲院风荷附近步道串联；先查郭庄入口及公交，不建议安排为整湖环游终点。",
+        "duration": "编辑建议：约1.5小时",
+        "notice": "小型园林适合慢看借景与水院；不是全天开放的普通湖滨步道，需留出入园时间。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 90,
+      "area": "杭州·西湖杨公堤",
+      "effort": "short",
+      "timeOfDay": "day",
+      "tags": [
+        "culture",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "杭州市文旅局 · 官方杭州导览（历史参考）",
+          "url": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        },
+        {
+          "label": "西湖管委会 · 景区导览与公告",
+          "url": "https://westlake.hangzhou.gov.cn/"
+        }
+      ],
+      "bookingUrl": "https://westlake.hangzhou.gov.cn/"
+    },
+    {
+      "attractionId": "xian-qinshihuang",
+      "practicalInfo": {
+        "address": "西安市临潼区秦陵北路秦始皇帝陵博物院",
+        "ticket": "普通成人120元、符合条件学生60元；所有观众含政策性免票人员均须通过官方渠道实名预约。",
+        "openingHours": "11月16日至次年3月15日检票8:30–16:30、18:00闭馆；旺季及特殊日期另见公告。",
+        "transport": "位于临潼，先查公共交通与接驳；兵马俑展区和丽山园两区之间可乘官方免费摆渡车。",
+        "duration": "编辑建议：约5小时",
+        "notice": "建议独立安排大半天并预留往返城区交通；先完成官方预约再出发，随身携带预约证件。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 300,
+      "area": "西安东郊·临潼",
+      "effort": "full-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "秦始皇帝陵博物院 · 官方导览",
+          "url": "https://bmy.com.cn/guide/"
+        },
+        {
+          "label": "秦始皇帝陵博物院 · 官方票务须知",
+          "url": "https://www.bmy.com.cn/jingtai/bmyweb/ticketing.html"
+        }
+      ],
+      "bookingUrl": "https://bmy.com.cn/guide/"
+    },
+    {
+      "attractionId": "xian-chengqiang",
+      "practicalInfo": {
+        "address": "西安城墙；建议先选永宁门等具体登城口",
+        "ticket": "政府公开门票政策：全票54元、半票27元；自行车、演出等服务另行核对。",
+        "openingHours": "各登城口、城墙路段及演出有不同开放安排，夜游前核对所选入口的停检和下城时间。",
+        "transport": "先选登城口，再查地铁和步行；不同入口不应按同一个导航终点处理。",
+        "duration": "编辑建议：约2.5小时",
+        "notice": "本次按局部城墙慢行估时，不含完整环墙；骑行受天气、路况和租车服务时间限制。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 150,
+      "area": "西安·古城南门",
+      "effort": "half-day",
+      "timeOfDay": "any",
+      "tags": [
+        "culture",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "曲江新区管委会 · 城墙门票政策",
+          "url": "https://qjxq.xa.gov.cn/zwgk/ndzdxxgk/jytabl/1958091978013503489.html"
+        }
+      ],
+      "bookingUrl": "https://qjxq.xa.gov.cn/zwgk/ndzdxxgk/jytabl/1958091978013503489.html"
+    },
+    {
+      "attractionId": "xian-dayanta",
+      "practicalInfo": {
+        "address": "西安市雁塔区大雁塔、大慈恩寺一带",
+        "ticket": "广场、寺院参观与登塔是不同范围；历史官方介绍列寺院票及登塔另收费，当前价格请向大慈恩寺确认。",
+        "openingHours": "寺院、登塔和广场活动各有时段；仅在确认预约与停检时间后安排入寺或登塔。",
+        "transport": "可查询地铁大雁塔站及步行路线；与大唐不夜城相邻，适合按白天寺院、傍晚街区顺序安排。",
+        "duration": "编辑建议：约2小时",
+        "notice": "本次估时为寺院周边及重点参观；喷泉、演艺有独立时刻，不能保证到场即有演出。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 120,
+      "area": "西安·大雁塔曲江",
+      "effort": "short",
+      "timeOfDay": "day",
+      "tags": [
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "西安市政府 · 大雁塔参观介绍（2019）",
+          "url": "https://en.xa.gov.cn/CultureTravel/Attractions/1691691504798126082.html"
+        }
+      ],
+      "bookingUrl": "https://en.xa.gov.cn/CultureTravel/Attractions/1691691504798126082.html"
+    },
+    {
+      "attractionId": "xian-datangbuyecheng",
+      "practicalInfo": {
+        "address": "西安市曲江新区大雁塔南侧大唐不夜城步行街区",
+        "ticket": "公共街区与剧场、场馆及消费项目分别管理；购买演出或体验前确认项目和价格。",
+        "openingHours": "适合傍晚至夜间漫步；灯光、街头表演、临时管控和闭演以大唐不夜城当日公告为准。",
+        "transport": "从大雁塔周边步行串联较方便；大客流时关注地铁出入口及公交疏散调整。",
+        "duration": "编辑建议：约2小时",
+        "notice": "优先安排在同日最后一站，预留返程；政府2026年国庆临时环线属假期措施，不能当作全年固定班线。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 120,
+      "area": "西安·大雁塔曲江",
+      "effort": "short",
+      "timeOfDay": "evening",
+      "tags": [
+        "walk",
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "西安市政府 · 大唐不夜城出行提示",
+          "url": "https://www.xa.gov.cn/ztzl/ztzl/lzledc/ywdc/2104406003366875138.html"
+        }
+      ]
+    },
+    {
+      "attractionId": "xian-shaanxi-history-museum",
+      "practicalInfo": {
+        "address": "西安市雁塔区小寨东路91号（本馆）",
+        "ticket": "基本陈列免费但需实名预约；唐代壁画珍品展等特展另收费，勿购买不明第三方捆绑门票。",
+        "openingHours": "11月15日至次年3月14日9:00–17:30，16:30停止检票；本馆周一闭馆，法定节假日另公告。",
+        "transport": "官方指引：小寨站（2/3号线）或大雁塔站（3/4号线）后步行。",
+        "duration": "编辑建议：约4小时",
+        "notice": "此处为小寨本馆，非秦汉馆；通常提前5天17:00放票，以官方成功订单和预约场次为准。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 240,
+      "area": "西安·小寨大雁塔",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "陕西历史博物馆 · 官方导览及预约",
+          "url": "https://www.sxhm.com/guide.html"
+        }
+      ],
+      "bookingUrl": "https://www.sxhm.com/guide.html"
+    },
+    {
+      "attractionId": "xian-hanyangling",
+      "practicalInfo": {
+        "address": "西咸新区秦汉新城汉景帝阳陵博物院；先确认东门入口",
+        "ticket": "官方2026年公告列旺季3–11月成人70元、学生35元；12–2月票价需在官方预约页核对。",
+        "openingHours": "官方中秋国庆延时公告仅适用于相应假期；普通日期开闭馆、停检时间请在预约渠道核实。",
+        "transport": "官方建议高德搜索“汉景帝阳陵博物院东门”；专线班次有变动，出发前查询往返交通。",
+        "duration": "编辑建议：约4小时",
+        "notice": "位于城北远郊，与临潼兵马俑并非同一区域；建议分日安排，勿按城区博物馆之间的步行距离估算。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 240,
+      "area": "西安北郊·秦汉新城",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "西咸新区管委会 · 汉阳陵官方购票与交通",
+          "url": "https://www.xixianxinqu.gov.cn/xwzx/tzgg/2102210734410776577.html"
+        }
+      ],
+      "bookingUrl": "https://www.xixianxinqu.gov.cn/xwzx/tzgg/2102210734410776577.html"
+    },
+    {
+      "attractionId": "xian-guangrensi",
+      "practicalInfo": {
+        "address": "西安市莲湖区西北一路152号广仁寺",
+        "ticket": "西安市政府公开信息确认免费开放；当前入寺登记及特别活动要求以寺方公告为准。",
+        "openingHours": "政府历史介绍参考8:00–17:00；本次未确认最新寺院时刻，请安排白天并提前向寺方核实。",
+        "transport": "位于城墙西北角一带；在高德选择广仁寺入口查询公交与步行，勿直接导航城墙登城口。",
+        "duration": "编辑建议：约1.5小时",
+        "notice": "殿堂、法会与外部参观路线可能不同；不拍摄未获准的宗教活动，尊重场所秩序。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 90,
+      "area": "西安·古城西北",
+      "effort": "short",
+      "timeOfDay": "day",
+      "tags": [
+        "culture"
+      ],
+      "sources": [
+        {
+          "label": "西安市政府 · 广仁寺免费开放信息（2022）",
+          "url": "https://en.xa.gov.cn/MediaCenter/News/1691691430705745921.html"
+        }
+      ]
+    },
+    {
+      "attractionId": "xian-xiaoyanta",
+      "practicalInfo": {
+        "address": "西安市碑林区友谊西路72号西安博物院（小雁塔园区）",
+        "ticket": "基本参观免费，实行实名预约；特殊展览、登塔及活动是否开放须另查官方公告。",
+        "openingHours": "园区和展厅可能有不同开放、停检及闭馆安排；选择参观日期后核对西安博物院官网公告。",
+        "transport": "先选西安博物院对外入口再查询地铁与步行；小雁塔和博物院展厅可在同一片园区内安排。",
+        "duration": "编辑建议：约3小时",
+        "notice": "小雁塔园区与展厅并非任何时候同步开放；预约成功后按所选时段持证入院。",
+        "verifiedAt": "2026-12-03"
+      },
+      "visitMinutes": 180,
+      "area": "西安·小雁塔博物院",
+      "effort": "half-day",
+      "timeOfDay": "day",
+      "tags": [
+        "culture",
+        "walk"
+      ],
+      "sources": [
+        {
+          "label": "西安博物院 · 官网预约及公告",
+          "url": "https://www.xabwy.com/index.html"
+        },
+        {
+          "label": "西安市政府 · 博物馆参观信息名录",
+          "url": "https://www.xa.gov.cn/gk/wtly/ssml/62d8ba0ef8fd1c4c210ae016.html"
+        }
+      ],
+      "bookingUrl": "https://www.xabwy.com/index.html"
+    }
+  ]
+}

@@ -1,0 +1,510 @@
+[
+  {
+    "id": "hefei-baogongyuan",
+    "cityId": "hefei"
+  },
+  {
+    "id": "hefei-sanhe",
+    "cityId": "hefei"
+  },
+  {
+    "id": "hefei-chaohu",
+    "cityId": "hefei"
+  },
+  {
+    "id": "xiamen-gulangyu",
+    "cityId": "xiamen"
+  },
+  {
+    "id": "xiamen-zhiwuyuan",
+    "cityId": "xiamen"
+  },
+  {
+    "id": "xiamen-huandaolu",
+    "cityId": "xiamen"
+  },
+  {
+    "id": "lanzhou-gansu-bowuguan",
+    "cityId": "lanzhou"
+  },
+  {
+    "id": "lanzhou-huanghe",
+    "cityId": "lanzhou"
+  },
+  {
+    "id": "lanzhou-baitashan",
+    "cityId": "lanzhou"
+  },
+  {
+    "id": "guangzhou-guangzhouta",
+    "cityId": "guangzhou"
+  },
+  {
+    "id": "guangzhou-chenjiaci",
+    "cityId": "guangzhou"
+  },
+  {
+    "id": "guangzhou-shamian",
+    "cityId": "guangzhou"
+  },
+  {
+    "id": "guiyang-qingyan",
+    "cityId": "guiyang"
+  },
+  {
+    "id": "guiyang-qianlingshan",
+    "cityId": "guiyang"
+  },
+  {
+    "id": "guiyang-jiaxiulou",
+    "cityId": "guiyang"
+  },
+  {
+    "id": "haikou-qilou",
+    "cityId": "haikou"
+  },
+  {
+    "id": "haikou-jiarihaitan",
+    "cityId": "haikou"
+  },
+  {
+    "id": "haikou-huoshankou",
+    "cityId": "haikou"
+  },
+  {
+    "id": "shijiazhuang-zhengding",
+    "cityId": "shijiazhuang"
+  },
+  {
+    "id": "shijiazhuang-xibaipo",
+    "cityId": "shijiazhuang"
+  },
+  {
+    "id": "shijiazhuang-zhangshiyan",
+    "cityId": "shijiazhuang"
+  },
+  {
+    "id": "harbin-zhongyangdajie",
+    "cityId": "harbin"
+  },
+  {
+    "id": "harbin-shengsuofeiya",
+    "cityId": "harbin"
+  },
+  {
+    "id": "harbin-taiyangdao",
+    "cityId": "harbin"
+  },
+  {
+    "id": "luoyang-longmen",
+    "cityId": "luoyang"
+  },
+  {
+    "id": "luoyang-bowuguan",
+    "cityId": "luoyang"
+  },
+  {
+    "id": "luoyang-luoyi",
+    "cityId": "luoyang"
+  },
+  {
+    "id": "wuhan-huanghelou",
+    "cityId": "wuhan"
+  },
+  {
+    "id": "wuhan-donghu",
+    "cityId": "wuhan"
+  },
+  {
+    "id": "wuhan-hubei-bowuguan",
+    "cityId": "wuhan"
+  },
+  {
+    "id": "zhangjiajie-senlingongyuan",
+    "cityId": "zhangjiajie"
+  },
+  {
+    "id": "zhangjiajie-tianmenshan",
+    "cityId": "zhangjiajie"
+  },
+  {
+    "id": "zhangjiajie-huanglongdong",
+    "cityId": "zhangjiajie"
+  },
+  {
+    "id": "suzhou-zhuozhengyuan",
+    "cityId": "suzhou"
+  },
+  {
+    "id": "suzhou-huqiu",
+    "cityId": "suzhou"
+  },
+  {
+    "id": "suzhou-pingjianglu",
+    "cityId": "suzhou"
+  },
+  {
+    "id": "jingdezhen-taoci-bowuguan",
+    "cityId": "jingdezhen"
+  },
+  {
+    "id": "jingdezhen-yaoli",
+    "cityId": "jingdezhen"
+  },
+  {
+    "id": "jingdezhen-taoxichuan",
+    "cityId": "jingdezhen"
+  },
+  {
+    "id": "changchun-weimanhuanggong",
+    "cityId": "changchun"
+  },
+  {
+    "id": "changchun-jingyuetan",
+    "cityId": "changchun"
+  },
+  {
+    "id": "changchun-changying",
+    "cityId": "changchun"
+  },
+  {
+    "id": "dalian-xinghai",
+    "cityId": "dalian"
+  },
+  {
+    "id": "dalian-jinshitan",
+    "cityId": "dalian"
+  },
+  {
+    "id": "dalian-laohutan",
+    "cityId": "dalian"
+  },
+  {
+    "id": "xining-qinghai-bowuguan",
+    "cityId": "xining"
+  },
+  {
+    "id": "xining-taersi",
+    "cityId": "xining"
+  },
+  {
+    "id": "xining-dongguan",
+    "cityId": "xining"
+  },
+  {
+    "id": "qingdao-zhanqiao",
+    "cityId": "qingdao"
+  },
+  {
+    "id": "qingdao-badaguan",
+    "cityId": "qingdao"
+  },
+  {
+    "id": "qingdao-laoshan",
+    "cityId": "qingdao"
+  },
+  {
+    "id": "datong-yungang",
+    "cityId": "datong"
+  },
+  {
+    "id": "datong-huayansi",
+    "cityId": "datong"
+  },
+  {
+    "id": "datong-guchengqiang",
+    "cityId": "datong"
+  },
+  {
+    "id": "dali-gucheng",
+    "cityId": "dali"
+  },
+  {
+    "id": "dali-erhai",
+    "cityId": "dali"
+  },
+  {
+    "id": "dali-chongshengsi",
+    "cityId": "dali"
+  },
+  {
+    "id": "taipei-101",
+    "cityId": "taipei"
+  },
+  {
+    "id": "taipei-gugong",
+    "cityId": "taipei"
+  },
+  {
+    "id": "taipei-xiangshan",
+    "cityId": "taipei"
+  },
+  {
+    "id": "hohhot-dazhaosi",
+    "cityId": "hohhot"
+  },
+  {
+    "id": "hohhot-neimenggu-bowuyuan",
+    "cityId": "hohhot"
+  },
+  {
+    "id": "hohhot-zhaojun",
+    "cityId": "hohhot"
+  },
+  {
+    "id": "guilin-lijiang",
+    "cityId": "guilin"
+  },
+  {
+    "id": "guilin-xiangbishan",
+    "cityId": "guilin"
+  },
+  {
+    "id": "guilin-liangjiangsihu",
+    "cityId": "guilin"
+  },
+  {
+    "id": "yinchuan-xixialing",
+    "cityId": "yinchuan"
+  },
+  {
+    "id": "yinchuan-zhenbeibu",
+    "cityId": "yinchuan"
+  },
+  {
+    "id": "yinchuan-helanshan",
+    "cityId": "yinchuan"
+  },
+  {
+    "id": "lhasa-budalagong",
+    "cityId": "lhasa"
+  },
+  {
+    "id": "lhasa-dazhaosi",
+    "cityId": "lhasa"
+  },
+  {
+    "id": "lhasa-luobulinka",
+    "cityId": "lhasa"
+  },
+  {
+    "id": "urumqi-xinjiang-bowuguan",
+    "cityId": "urumqi"
+  },
+  {
+    "id": "urumqi-tianshan",
+    "cityId": "urumqi"
+  },
+  {
+    "id": "urumqi-dabazha",
+    "cityId": "urumqi"
+  },
+  {
+    "id": "shanghai-waitan",
+    "cityId": "shanghai"
+  },
+  {
+    "id": "shanghai-yuyuan",
+    "cityId": "shanghai"
+  },
+  {
+    "id": "shanghai-bowuguan",
+    "cityId": "shanghai"
+  },
+  {
+    "id": "tianjin-wudadao",
+    "cityId": "tianjin"
+  },
+  {
+    "id": "tianjin-zhiyan",
+    "cityId": "tianjin"
+  },
+  {
+    "id": "tianjin-guwenhuajie",
+    "cityId": "tianjin"
+  },
+  {
+    "id": "hong-kong-victoria-harbour",
+    "cityId": "hong-kong"
+  },
+  {
+    "id": "hong-kong-the-peak",
+    "cityId": "hong-kong"
+  },
+  {
+    "id": "hong-kong-palace-museum",
+    "cityId": "hong-kong"
+  },
+  {
+    "id": "macao-dasanba",
+    "cityId": "macao"
+  },
+  {
+    "id": "macao-senado-square",
+    "cityId": "macao"
+  },
+  {
+    "id": "macao-tourism-tower",
+    "cityId": "macao"
+  },
+  {
+    "id": "chengdu-panda-base",
+    "cityId": "chengdu"
+  },
+  {
+    "id": "chengdu-dujiangyan",
+    "cityId": "chengdu"
+  },
+  {
+    "id": "chengdu-qingchengshan",
+    "cityId": "chengdu"
+  },
+  {
+    "id": "chengdu-wuhouci",
+    "cityId": "chengdu"
+  },
+  {
+    "id": "chengdu-jinli",
+    "cityId": "chengdu"
+  },
+  {
+    "id": "chengdu-luodai",
+    "cityId": "chengdu"
+  },
+  {
+    "id": "chengdu-anren",
+    "cityId": "chengdu"
+  },
+  {
+    "id": "chengdu-sanshenghuaxiang",
+    "cityId": "chengdu"
+  },
+  {
+    "id": "chongqing-hongyadong",
+    "cityId": "chongqing"
+  },
+  {
+    "id": "chongqing-jiefangbei",
+    "cityId": "chongqing"
+  },
+  {
+    "id": "chongqing-ciqikou",
+    "cityId": "chongqing"
+  },
+  {
+    "id": "chongqing-changjiang-suodao",
+    "cityId": "chongqing"
+  },
+  {
+    "id": "chongqing-wulong",
+    "cityId": "chongqing"
+  },
+  {
+    "id": "chongqing-eling-park",
+    "cityId": "chongqing"
+  },
+  {
+    "id": "chongqing-shanchengxiang",
+    "cityId": "chongqing"
+  },
+  {
+    "id": "chongqing-huangjueping",
+    "cityId": "chongqing"
+  },
+  {
+    "id": "beijing-gugong",
+    "cityId": "beijing"
+  },
+  {
+    "id": "beijing-mutianyu",
+    "cityId": "beijing"
+  },
+  {
+    "id": "beijing-yiheyuan",
+    "cityId": "beijing"
+  },
+  {
+    "id": "beijing-tiantan",
+    "cityId": "beijing"
+  },
+  {
+    "id": "beijing-yuanmingyuan",
+    "cityId": "beijing"
+  },
+  {
+    "id": "beijing-jingshan",
+    "cityId": "beijing"
+  },
+  {
+    "id": "beijing-fahaisi",
+    "cityId": "beijing"
+  },
+  {
+    "id": "beijing-guanxiangtai",
+    "cityId": "beijing"
+  },
+  {
+    "id": "xian-qinshihuang",
+    "cityId": "xian"
+  },
+  {
+    "id": "xian-chengqiang",
+    "cityId": "xian"
+  },
+  {
+    "id": "xian-dayanta",
+    "cityId": "xian"
+  },
+  {
+    "id": "xian-datangbuyecheng",
+    "cityId": "xian"
+  },
+  {
+    "id": "xian-shaanxi-history-museum",
+    "cityId": "xian"
+  },
+  {
+    "id": "xian-hanyangling",
+    "cityId": "xian"
+  },
+  {
+    "id": "xian-guangrensi",
+    "cityId": "xian"
+  },
+  {
+    "id": "xian-xiaoyanta",
+    "cityId": "xian"
+  },
+  {
+    "id": "hangzhou-xihu",
+    "cityId": "hangzhou"
+  },
+  {
+    "id": "hangzhou-lingyinsi",
+    "cityId": "hangzhou"
+  },
+  {
+    "id": "hangzhou-xixi",
+    "cityId": "hangzhou"
+  },
+  {
+    "id": "hangzhou-leifengta",
+    "cityId": "hangzhou"
+  },
+  {
+    "id": "hangzhou-longjingcun",
+    "cityId": "hangzhou"
+  },
+  {
+    "id": "hangzhou-yunqi",
+    "cityId": "hangzhou"
+  },
+  {
+    "id": "hangzhou-faxisi",
+    "cityId": "hangzhou"
+  },
+  {
+    "id": "hangzhou-guozhuang",
+    "cityId": "hangzhou"
+  }
+]

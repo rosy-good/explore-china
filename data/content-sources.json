@@ -1,0 +1,132 @@
+[
+  {
+    "id": "sh-city",
+    "label": "上海市政府 · 黄浦区文旅",
+    "url": "https://www.shanghai.gov.cn/huangpu/index.html"
+  },
+  {
+    "id": "sh-spots",
+    "label": "上海市人社局 · 上海景点",
+    "url": "https://rsj.sh.gov.cn/t05_17891/20260611/t0035_1441416.html"
+  },
+  {
+    "id": "sh-list",
+    "label": "上海市文旅局 · 景区名录",
+    "url": "https://whlyj.sh.gov.cn/4ajjq/20191008/0022-28627.html"
+  },
+  {
+    "id": "sz-heritage",
+    "label": "苏州市文旅局 · 文化遗产",
+    "url": "https://wglj.suzhou.gov.cn/szwhgdhlyj/whyz/list_tt.shtml"
+  },
+  {
+    "id": "sz-city",
+    "label": "苏州市政府 · 跟着地名看苏州",
+    "url": "https://www.suzhou.gov.cn/gzdmksz/gzdmksz.shtml"
+  },
+  {
+    "id": "sz-list",
+    "label": "苏州市文旅局 · 景区名录",
+    "url": "https://wglj.suzhou.gov.cn/szwhgdhlyj/Ajqq/list_tt.shtml"
+  },
+  {
+    "id": "xm-guide",
+    "label": "教育部公开资料 · 厦门景点介绍（2018）",
+    "url": "https://www.moe.gov.cn/jyb_xwfb/xw_zt/moe_357/jyzt_2018n/2018_zt21/18zt21_sssc/201810/W020181012369276003674.pdf#page=20"
+  },
+  {
+    "id": "xm-garden",
+    "label": "i厦门 · 植物园预约服务",
+    "url": "https://ixm.xm.gov.cn/yyzx/202411/t20241106_97544.htm?type=web"
+  },
+  {
+    "id": "xm-jimei",
+    "label": "i厦门 · 集美区介绍",
+    "url": "https://ixm.xm.gov.cn/qu/jm/"
+  },
+  {
+    "id": "dl-road",
+    "label": "交通运输部 · 大理山海与人文目的地",
+    "url": "https://www.mot.gov.cn/xinwen/jiaotongyaowen/202512/t20251226_4184062.html"
+  },
+  {
+    "id": "dl-culture",
+    "label": "文化和旅游部 · 大理非遗体验",
+    "url": "https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9701.html"
+  },
+  {
+    "id": "dl-pagodas",
+    "label": "云南省公开资料 · 崇圣寺三塔",
+    "url": "https://www.ynxc.gov.cn/uploadfile/s61/2024/0419/20240419094718599.pdf#page=10"
+  },
+  {
+    "id": "gz-routes",
+    "label": "广州市文旅局 · 城市文化游线路",
+    "url": "https://wglj.gz.gov.cn/ztmb/gzhyn/lyxl/content/post_8829858.html"
+  },
+  {
+    "id": "gz-list",
+    "label": "广州市文旅局 · 景区名录（2026年10月）",
+    "url": "https://wglj.gz.gov.cn/ggfw/lyl/lydwcx/content/post_11062517.html"
+  },
+  {
+    "id": "wh-list",
+    "label": "武汉市政府 · 景区介绍与名录",
+    "url": "https://www.wuhan.gov.cn/sy/whyw/202312/t20231229_2331934.shtml"
+  },
+  {
+    "id": "wh-qingchuan",
+    "label": "武汉市文旅局 · 晴川阁介绍",
+    "url": "https://wlj.wuhan.gov.cn/zfxxgk/fdzdgknr/jgjj/zsdw/202008/t20200827_1437251.shtml"
+  },
+  {
+    "id": "wh-streets",
+    "label": "武汉市交通运输局 · 古德寺与历史街区",
+    "url": "https://jtj.wuhan.gov.cn/jtzx/zwdt/202403/t20240318_2373945.shtml"
+  },
+  {
+    "id": "wh-history",
+    "label": "武汉市政府 · 黎黄陂路历史街区",
+    "url": "https://www.wuhan.gov.cn/whyw/bmdt/202411/t20241111_2482818.shtml"
+  },
+  {
+    "id": "qd-coast",
+    "label": "青岛海滨风景区 · 景区介绍",
+    "url": "https://www.qdseaside.cn/mobile/about.asp?id=1"
+  },
+  {
+    "id": "qd-city",
+    "label": "青岛市政府 · 扬帆青岛",
+    "url": "https://www.qingdao.gov.cn/yfqd/"
+  },
+  {
+    "id": "qd-mountain",
+    "label": "青岛政务网 · 崂山山海景观",
+    "url": "https://www.qingdao.gov.cn/zwgk/xxgk/whly/gkml/gzxx/202410/t20241014_8423954.shtml"
+  },
+  {
+    "id": "zjj-city",
+    "label": "湖南省文旅厅 · 印象张家界",
+    "url": "https://whhlyt.hunan.gov.cn/whhlyt/wldhzjj/wldh_zjj.html"
+  },
+  {
+    "id": "zjj-tianmen",
+    "label": "湖南省文旅厅 · 天门山",
+    "url": "https://whhlyt.hunan.gov.cn/whhlyt/wldhjqjd/202208/t20220816_27583771.html"
+  },
+  {
+    "id": "zjj-lake",
+    "label": "湖南省文旅厅 · 宝峰湖",
+    "url": "https://whhlyt.hunan.gov.cn/whhlyt/wldhjqjd/202208/t20220816_27583716.html"
+  },
+  {
+    "id": "zjj-canyon",
+    "label": "湖南省文旅厅 · 张家界大峡谷",
+    "url": "https://whhlyt.hunan.gov.cn/whhlyt/wldhjqjd/202208/t20220816_27583769.html"
+  },
+  {
+    "id": "zjj-culture",
+    "label": "湖南省文旅厅 · 民俗风情体验",
+    "url": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+  }
+]

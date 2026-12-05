@@ -6,3 +6,39 @@ dist-ssr
 .screenshots
 *.tsbuildinfo
 .trae-html-share-packages
+
+# 保留本地素材与设计图；已有受版本控制的媒体不受影响
+work/design/*.svg
+
+# Application photos and attribution are included so a clone is runnable.
+
+# Local map credentials and Worker runtime
+.env*
+!.env.example
+.dev.vars*
+.wrangler/
+
+.sites-runtime/
+
+# Local backups, deployment packages and historical checkouts
+/work/
+
+# Private credentials, logs, recordings and local deployment state
+*.log
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+.aws/
+.ssh/
+.vercel/
+.netlify/
+coverage/
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.zip
+*.tar.gz
+*.tgz
